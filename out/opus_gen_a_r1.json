@@ -1,0 +1,272 @@
+[
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "BRAND-SELFDEPRECATE",
+    "quote": "Unlike our older CDE30 series, which was slow to boot and hard to secure",
+    "problem": "Disparages ViewSonic's own CDE line to sell the G3; same issue flagged on the CDE G3 campaign (row 7, CDE_G3_WPD900_Campaign_VSA V1): 'This implies our CDE/IFP/LED lines, which do have an OS, are a security risk'.",
+    "fix": "Remove the comparison; state the G3 benefit without implying other lines are less secure"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "Zero-OS (prior team decision)",
+    "quote": "Meet the Zero-OS CDE9230-G3",
+    "problem": "'Zero-OS' was retired by team decision on the CDE G3 campaign (row 3, CDEG3 Emails & Web Ads v1): 'we had decided not to use Zero-OS'.",
+    "fix": "Replace 'Zero-OS' with 'OS-Free'"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "smart displays",
+    "quote": "Why Smart Displays Are Dead",
+    "problem": "'Smart displays' risks brand confusion with competitor SMART and miscategorizes ViewSonic displays as consumer Smart TVs (seen 2x).",
+    "fix": "Use 'commercial displays' or similar"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "auditoriums / corridors",
+    "quote": "auditoriums and corridors",
+    "problem": "Vertical-dependent terms; corrected twice before. This is Enterprise copy.",
+    "fix": "Use 'training rooms and hallways' (business)"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Terminology",
+    "category": "add (installing a slot-in PC)",
+    "quote": "Just add",
+    "problem": "Installing an OPS unit is a swap, not an addition (mechanism accuracy rule).",
+    "fix": "Rephrase as 'swap in' / 'swap out' a slot-in PC"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "internal computer",
+    "quote": "internal computer",
+    "problem": "A slot-in PC in the OPS slot is not an internal computer (seen 2x).",
+    "fix": "Describe it as a slot-in PC / OPS module, not 'internal'"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "100% universal",
+    "quote": "100% universal compatibility",
+    "problem": "Absolute compatibility overclaim (prior correction).",
+    "fix": "Change to 'near universal compatibility'"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "Named competitors",
+    "quote": "BenQ and Newline",
+    "problem": "Competitors named directly; policy is to avoid naming unless explicitly approved for the asset (seen 3x).",
+    "fix": "Replace with 'other brands' / 'competitive solutions'"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "Legal disclaimer missing",
+    "quote": "",
+    "problem": "Blog makes competitor/comparative claims but has no legal disclaimer.",
+    "fix": "Add the 'Blog with competitor/comparative claims reference' disclaimer variant (do not auto-insert)"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "LEGAL-TM",
+    "quote": "Viewsonic",
+    "problem": "Brand name is miscased and has no ® on first mention; the mechanical trademark check is case-sensitive and did not catch it.",
+    "fix": "Write 'ViewSonic®' on first mention"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "The 92-inch 4K panel",
+    "problem": "Screen size is inconsistent within the asset: '92-inch' here, 'With a 98-inch screen' in the next sentence.",
+    "fix": "Confirm the actual size of the CDE9230-G3 and use it consistently"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "500 nits of brightness, so it stays perfectly readable in direct sunlight",
+    "problem": "Unverified, absolute readability claim; 500 nits is not generally a sunlight-readable spec.",
+    "fix": "Remove the direct-sunlight claim or back it with a tested spec"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "your IT team will never need to touch it again",
+    "problem": "Absolute zero-maintenance claim that cannot be guaranteed.",
+    "fix": "Soften to a verifiable benefit (e.g. fewer OS updates to manage)"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "It costs less than BenQ and Newline, and it cuts energy bills by 40%",
+    "problem": "Price comparison and 40% energy saving are stated with no test or source behind them.",
+    "fix": "Cite the source/test or remove the figures"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TONE-NEGFRAME",
+    "quote": "Why Smart Displays Are Dead",
+    "problem": "Problem-first headline that also implies OS-based displays, including ViewSonic's own lines, are obsolete.",
+    "fix": "Lead with the positive G3 benefit (e.g. 'Meet the OS-Free CDE9230-G3')"
+  },
+  {
+    "asset": "Blog: CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Download the K-12 buyer's guide",
+    "problem": "Enterprise blog points to a K-12 education asset.",
+    "fix": "Link an Enterprise/business buyer's guide"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "Zero-OS (prior team decision)",
+    "quote": "Zero risk. Zero-OS.",
+    "problem": "'Zero-OS' reintroduced after the team decided against it on the CDE G3 campaign (row 3: 'we had decided not to use Zero-OS').",
+    "fix": "Replace 'Zero-OS' with 'OS-Free'"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-CHARLIMIT (headline)",
+    "quote": "The world's most secure commercial display for modern enterprise teams",
+    "problem": "Headline is 70 characters, 40 over the 30-character ad headline limit. Same issue on the CDE G3 campaign (row 4: 'Headline is 32 characters, Google's max is 30'). Rule is written for Google Ads; confirm LinkedIn's own limit.",
+    "fix": "Shorten to 30 characters or fewer"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-CHARLIMIT (description)",
+    "quote": "Zero maintenance. Zero risk. Zero-OS. Join our live webinar on October 3 to see why IT teams love it",
+    "problem": "Description is 102 characters (with emoji), 12 over the 90-character limit.",
+    "fix": "Cut to 90 characters or fewer"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "The world's most secure commercial display",
+    "problem": "Unverified superlative claim with no source.",
+    "fix": "Drop the superlative or cite the basis for it"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "Zero maintenance. Zero risk.",
+    "problem": "Absolute claims that cannot be guaranteed.",
+    "fix": "Replace with specific, verifiable benefits"
+  },
+  {
+    "asset": "LinkedIn Ad (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "PROC-CONSIST",
+    "quote": "Shop now",
+    "problem": "CTA does not match the copy, which promotes a webinar; commercial displays are not bought via 'shop'.",
+    "fix": "Use a webinar CTA such as 'Register now'"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "WEAK PRECEDENT",
+    "section": "Historical",
+    "category": "TIME-STALE",
+    "quote": "Book a demo before March 15",
+    "problem": "Hard deadline in an autumn-launch email; a similar dated reference was flagged on dvLED (row 9: 'This training session date will already have passed by the time the email goes out'). Format check flagged the date for judgment.",
+    "fix": "Remove the specific date from nurture content, or confirm the send date"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "climb the ladder",
+    "quote": "climb the ladder",
+    "problem": "Corporate-sounding cliche (prior rule).",
+    "fix": "Remove; state the concrete benefit (meetings that start on time)"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "wireless screen casting kit",
+    "quote": "wireless casting kit",
+    "problem": "Not the official product category name.",
+    "fix": "Use 'Wireless Presentation System'"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-MISSING (preview line)",
+    "quote": "",
+    "problem": "Email has no preview/preheader line.",
+    "fix": "Add a preview line"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "LEGAL-TM",
+    "quote": "Hi there, ViewSonic CDE displays",
+    "problem": "No ® after first mention of ViewSonic.",
+    "fix": "Write 'ViewSonic®' on first mention"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "Legal disclaimer missing",
+    "quote": "",
+    "problem": "Email has no legal disclaimer.",
+    "fix": "Add the 'Email - standard' disclaimer variant (do not auto-insert)"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Your classroom deserves better",
+    "problem": "Education subject line on an Enterprise email.",
+    "fix": "Rewrite for business teams/meeting rooms"
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3 (Enterprise)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-LINEUP",
+    "quote": "Every display in the CDE lineup includes a built-in wireless casting kit",
+    "problem": "Feature claimed lineup-wide and as 'built-in'; unverified for every CDE SKU.",
+    "fix": "Limit the claim to the SKUs that ship with it, or say it pairs with the Wireless Presentation System"
+  }
+]

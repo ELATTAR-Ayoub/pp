@@ -1,0 +1,78 @@
+
+===== sellsheet | gemini-2.5-pro | r1 | sentences 16 atoms 27 -> candidates 23 -> final 17 | editor dropped 1 | defects left 0 | failed checks 0
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with i || ""
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Self-deprecation of traditional video walls || "without the cost or complexity of traditional"
+  [LIKE|MAJOR|ACC-SPECS] Ambiguous resolution pairing across screen sizes || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MINOR|ACC-CLAIMS] Absolute claim of effortless maintenance || "while full-front access keeps long-term maint"
+  [LIKE|MAJOR|ACC-CLAIMS] Unsubstantiated faster installation claim || "enables faster installation with minimal disr"
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Disparagement of multi-cabinet video wall architecture || "eliminating the need for external control box"
+  [LIKE|MAJOR|ACC-CONTRA] Absolute claim of visibility from anywhere || "making branding content and presentations cle"
+  [LIKE|MAJOR|ACC-CONTRA] Contradiction between bezel-free and 99% screen ratio || "A bezel-free canvas with a 99% screen-to-body"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified 600-nit brightness outcome in bright rooms || "With 600 nits of brightness and 170° wide vie"
+  [LIKE|MINOR|STYLE-AI] Dangling modifier in Flip Chip COB sentence || "Once exclusive to flagship venues, the smooth"
+  [LIKE|MAJOR|ACC-CLAIMS] Unsubstantiated module replacement time claim || "Front, hot-swappable modules can be replaced "
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Calling onboard OS secure clashes with OS-Free line || "A simplified OS keeps daily use easy and secu"
+  [LIKE|MINOR|ACC-CLAIMS] Absolute claim of seamless control integration || "seamless Pro AV control integration"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified reduction in IT tickets and TCO || "daily management is streamlined, reducing IT "
+  [LIKE|MINOR|STYLE-AI] Connective also lacks antecedent in section opening || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MINOR|OTHER] Missing comma after introductory prepositional phrase in CTA || "For more information contact your ViewSonic r"
+  [LIKE|MINOR|OTHER] Unexpanded technical acronyms in body copy || "Bring COB dvLED performance into enterprise b"
+  [LIKE|MAJOR|ACC-LINEUP] Trolley mobility claimed lineup-wide across large display sizes || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MAJOR|AUD-SCOPE] Hero banner image shows classroom setting instead of enterprise || "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE"
+  [LIKE|MINOR|STYLE-AI] Same marketing words repeated || "easy"
+  [LIKE|MINOR|Bullet formatting s] Feature headings not in house bullet style (bold + colon) || "ALL-IN-ONE SIMPLICITY"
+  [LIKE|MINOR|PROC-CONSIST] Product name written two ways || "COB series"
+  DROPPED #10: the draft itself contradicts this finding | The draft explicitly limits the IP65/IK08 rating to the front surface by stating 'the smoo
+  IMAGES: A large dvLED display mounted on an interior architectural wall displaying students collaborating on tech | Boardroom installation of the dvLED display | Front-three-quarter view of the slim-bezel dvLED panel | Lobby signage installation of the dvLED display
+  RULE BREACHES: []
+
+===== sellsheet | gemini-2.5-pro | r2 | sentences 16 atoms 27 -> candidates 20 -> final 14 | editor dropped 0 | defects left 0 | failed checks 0
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with i || ""
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Traditional video wall disparagement undercuts own lineup || "without the cost or complexity of traditional"
+  [LIKE|MAJOR|ACC-SPECS] Ambiguous FHD and 2K resolution mapping across display sizes || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MAJOR|ACC-CLAIMS] Absolute claim describing maintenance as effortless || "keeps long-term maintenance effortless."
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Multi-cabinet setup disparagement damages modular dvLED line || "eliminating the need for external control box"
+  [LIKE|MAJOR|ACC-CONTRA] Visibility from anywhere overclaim contradicts viewing angle || "making branding content and presentations cle"
+  [LIKE|MAJOR|ACC-CONTRA] Contradiction between bezel-free claim and 99% screen ratio || "A bezel-free canvas with a 99% screen-to-body"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified crisp visuals outcome tied to 600 nits brightness || "With 600 nits of brightness and 170° wide vie"
+  [LIKE|MINOR|ACC-MECH] Dangling modifier incorrectly attributes exclusivity to surface || "Once exclusive to flagship venues, the smooth"
+  [LIKE|MAJOR|ACC-CONTRA] Onboard OS security claim clashes with OS-Free product line || "A simplified OS keeps daily use easy and secu"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified operational claim of reducing IT tickets and TCO || "reducing IT tickets and TCO."
+  [LIKE|MINOR|STYLE-AI] Unearned connective adverb opens standalone block || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MINOR|OTHER] Missing comma after introductory phrase in CTA sentence || "For more information contact your ViewSonic r"
+  [LIKE|MINOR|OTHER] Technical acronyms introduced without definition || "With seamless Pro AV control integration, plu"
+  [LIKE|MAJOR|FMT-MISSING] Missing model numbers and ordering SKUs in sell sheet || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MAJOR|ACC-LINEUP] Universal trolley mounting claim across all sizes || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MAJOR|AUD-SCOPE] Hero display image depicts students rather than enterprise setting || "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE"
+  [LIKE|MINOR|STYLE-AI] Same marketing words repeated || "easy"
+  [LIKE|MINOR|Bullet formatting s] Feature headings not in house bullet style (bold + colon) || "ALL-IN-ONE SIMPLICITY"
+  [LIKE|MINOR|PROC-CONSIST] Product name written two ways || "COB series"
+  IMAGES: A large dvLED display mounted high on an atrium wall displaying a group of students collaborating on an educat | An enterprise boardroom environment featuring an installed dvLED presentation display. | A close-up view of the display hardware and surface finish. | A large-format dvLED video wall installed as a lobby centerpiece.
+  RULE BREACHES: []
+
+===== sellsheet | gemini-2.5-pro | r3 | sentences 16 atoms 27 -> candidates 24 -> final 16 | editor dropped 1 | defects left 0 | failed checks 0
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with i || ""
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Traditional video walls disparaged as costly and complex || "without the cost or complexity of traditional"
+  [LIKE|MAJOR|ACC-SPECS] Unclear mapping of FHD and 2K resolutions to display sizes || "with FHD and 2K resolutions"
+  [LIKE|MINOR|ACC-CLAIMS] Absolute claim that long-term maintenance is effortless || "keeps long-term maintenance effortless"
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Multi-cabinet setups and external boxes branded complex || "eliminating the need for external control box"
+  [LIKE|MAJOR|ACC-CONTRA] Visible from anywhere overstates 170-degree viewing angle || "making branding content and presentations cle"
+  [LIKE|MAJOR|ACC-CONTRA] Bezel-free claim contradicts 99 percent screen-to-body ratio || "A bezel-free canvas with a 99% screen-to-body"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified crispness claim for 600 nits in bright rooms || "With 600 nits of brightness and 170° wide vie"
+  [LIKE|MINOR|STYLE-AI] Dangling modifier misattaches historical exclusivity to surface || "Once exclusive to flagship venues, the smooth"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified claim that modules are replaced in minutes || "Front, hot-swappable modules can be replaced "
+  [LIKE|MAJOR|ACC-CONTRA] Simplified OS claimed secure conflicts with OS-Free line || "A simplified OS keeps daily use easy and secu"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified claims of reducing IT tickets and lower TCO || "daily management is streamlined, reducing IT "
+  [LIKE|MINOR|ACC-CLAIMS] Absolute claim of seamless Pro AV control integration || "With seamless Pro AV control integration"
+  [LIKE|MINOR|STYLE-AI] Connective adverb also lacks antecedent at block start || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MINOR|STYLE-AI] Missing comma after introductory prepositional phrase in CTA || "For more information contact your ViewSonic r"
+  [LIKE|MINOR|OTHER] Technical acronyms CEC and TCO unexpanded on first use || "while HDMI CEC adds everyday convenience with"
+  [LIKE|MAJOR|FMT-MISSING] Missing specific SKU model numbers and per-size specifications || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MAJOR|ACC-LINEUP] Mobile trolley compatibility claimed universally across all sizes || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MAJOR|AUD-SCOPE] Hero image displays education content in an enterprise asset || "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE"
+  [LIKE|MINOR|STYLE-AI] Same marketing words repeated || "easy"
+  [LIKE|MINOR|Bullet formatting s] Feature headings not in house bullet style (bold + colon) || "ALL-IN-ONE SIMPLICITY"
+  [LIKE|MINOR|PROC-CONSIST] Product name written two ways || "COB series"
+  DROPPED #15: already checked by code | Counts of repeated marketing words such as 'easy' are checked by automated tooling.
+  IMAGES: A large dvLED display mounted in a multi-story building lobby displaying an image of students working collabor | Wall-mounted dvLED display installed in an enterprise boardroom | LDE series display panel hardware detail and bezel-free edge | Large dvLED display installation in a corporate building lobby
+  RULE BREACHES: []

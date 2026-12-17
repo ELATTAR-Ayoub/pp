@@ -1,0 +1,318 @@
+
+##### sellsheet | gemini-2.5-pro | V1 | r1
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> Uses negative, problem-first framing rather than the brand's preferred solution-oriented, positive framing.
+
+##### sellsheet | gemini-2.5-pro | V1 | r2
+
+##### sellsheet | gemini-2.5-pro | V1 | r3
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> Leads with negative/problem-first framing rather than leading with a positive, solution-oriented statement.
+
+##### sellsheet | gemini-2.5-pro | V5 | r1
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> ViewSonic house style prefers positive, solution-oriented phrasing rather than opening with a negative task the customer avoids.
+  OFFKEY [PROC-CONSIST] "daily management is streamlined, reducing IT tickets and TCO." -> 'TCO' is introduced as an undefined acronym on its first and only use in the asset.
+  JUDGECUT [ACC-CONTRA] "without the cost or complexity of traditional video walls." -> Dismissing traditional video walls as having prohibitive cost and complexity undercuts ViewSonic's own multi-c || MERGE: This duplicates candidate 5's observation regarding brand self-deprecation against ViewSonic's own video wall lineup for the exact same sentenc
+  JUDGECUT [OTHER] "Available in 108" to 163" sizes with FHD and 2K resolutions," -> Resolution phrasing is ambiguous or redundant depending on whether the lineup offers FHD, 4K, or only 1080p ac || MERGE: This makes the exact same point regarding ambiguous resolution specs on block B05 as candidate 2.
+
+##### sellsheet | gemini-2.5-pro | V5 | r2
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> The copy opens with a negative framing focusing on the problem of missing parts rather than leading with the positive benefit of complete packaging.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> Regional URL directs readers specifically to the AP region website.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> Unintroduced acronym in body copy.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing punctuation after introductory phrase.
+
+##### sellsheet | gemini-2.5-pro | V5 | r3
+  OFFKEY [ACC-MECH] "Front, hot-swappable modules can be replaced in minutes without removing the display." -> dvLED cabinet modules typically require powering down the unit prior to vacuum tool extraction to avoid damaging driver ICs and receiving cards. If power-down is required, calling them 'hot-swappable'
+  OFFKEY [PROC-CONSIST] "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE" -> The acronym 'dvLED' appears in heading B03 without having been introduced following 'Direct View LED' in title B01.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> 'TCO' is introduced without being defined or spelled out anywhere in the asset.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after introductory phrase 'For more information'.
+  JUDGECUT [ACC-CONTRA] "without the cost or complexity of traditional video walls." -> Praising the LDE series by framing traditional video walls as having excessive cost or complexity disparages V || MERGE: This duplicates candidate 5 regarding copy that undermines ViewSonic's parallel video wall line.
+  JUDGECUT [OTHER] "with FHD and 2K resolutions" -> Verify whether 'FHD and 2K resolutions' is accurate, as FHD (1080p) is conventionally synonymous with 2K in di || MERGE: This raises the same point as candidate 2 concerning the accuracy of the FHD and 2K resolution specifications.
+
+##### sellsheet | gemini-2.5-pro | V7 | r1
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> ViewSonic house style prefers positive, solution-oriented phrasing rather than opening with a negative task the customer avoids.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> Regional URL directs readers to the Asia-Pacific site, creating a scope mismatch if this enterprise asset is intended for North America or worldwide use.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym 'TCO' is used without being spelled out on first reference anywhere in the asset.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after the introductory phrase 'For more information'.
+  JUDGECUT [ACC-CONTRA] "without the cost or complexity of traditional video walls." -> Dismissing traditional video walls as having prohibitive cost and complexity undercuts ViewSonic's own multi-c || MERGE: This is identical in substance to finding 5 regarding disparagement of traditional video walls.
+
+##### sellsheet | gemini-2.5-pro | V7 | r2
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> The copy opens with a negative framing focusing on the problem of missing parts rather than leading with the positive benefit of complete packaging.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> Asia-Pacific regional URL slug restricts the market scope.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> 'TCO' is introduced without first spelling out Total Cost of Ownership.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after introductory clause.
+  JUDGECUT [ACC-SPECS] "Available in 108" to 163" sizes with FHD and 2K resolutions" -> The technical resolution specification across the 108" to 163" lineup is imprecise and potentially inaccurate. || MERGE: This raises the same specification issue in B05 as candidate 13, which identifies the error more specifically.
+
+##### sellsheet | gemini-2.5-pro | V7 | r3
+  OFFKEY [ACC-MECH] "Front, hot-swappable modules can be replaced in minutes without removing the display." -> dvLED cabinet modules typically require powering down the unit prior to vacuum tool extraction to avoid damaging driver ICs and receiving cards. If power-down is required, calling them 'hot-swappable'
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> The footer URL directs to the Asia-Pacific regional site (/ap), which conflicts with general enterprise collateral or Americas-targeted campaigns.
+  OFFKEY [PROC-CONSIST] "daily management is streamlined, reducing IT tickets and TCO." -> The acronym 'TCO' is used without being introduced or spelled out on first mention.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma following the introductory prepositional phrase 'For more information'.
+  JUDGECUT [ACC-CONTRA] "without the cost or complexity of traditional video walls." -> Praising the LDE series by framing traditional video walls as having excessive cost or complexity disparages V || MERGE: This duplicates finding 5 regarding disparaging ViewSonic's own parallel video wall lines.
+  JUDGECUT [ACC-CLAIMS] "making branding content and presentations clearly visible from anywher" -> The phrase claims 360-degree visibility, which is impossible and directly contradicted by the 170° viewing ang || INVALID: The draft uses common room-scale colloquial phrasing ('from anywhere' in the room), not a literal 360-degree geometric claim.
+
+##### sellsheet | gemini-3.1-pro-preview | V1 | r1
+
+##### sellsheet | gemini-3.1-pro-preview | V1 | r2
+
+##### sellsheet | gemini-3.1-pro-preview | V1 | r3
+
+##### sellsheet | gemini-3.1-pro-preview | V5 | r1
+  OFFKEY [ACC-SPECS] "Available in 108" to 163" sizes" -> Phrasing it as a range makes the product sound like a custom modular video wall rather than fixed-size AIO kits.
+  OFFKEY [STYLE-AI] "installation with minimal disruption, while full-front access keeps" -> Uses the 'X, while Y' formula to forcefully mash two unrelated benefits (installation speed and long-term maintenance) into a single, choppy sentence.
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> The copy opens with a negative framing focusing on the fear or chore of sourcing parts, rather than highlighting the positive benefit of having everything included.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> Regional URL directs traffic to a specific market rather than the global or intended regional site.
+  OFFKEY [FMT-MISSING] "ViewSonic® LDE COB Series of" -> The asset is missing a required model list or table of specific SKUs (e.g., LDE108-3) for buyers to reference.
+  OFFKEY [PROC-CONSIST] "daily management is streamlined, reducing IT tickets and TCO." -> The acronym 'TCO' is used without being spelled out first.
+  OFFKEY [OTHER] "allows fixed wall mounting or mobile trolleys for permanent" -> The phrasing implies the profile 'allows a mobile trolley' rather than allowing installation on one.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> There is a missing comma after 'information'.
+  JUDGECUT [OTHER] "sizes with FHD and 2K resolutions, the ViewSonic LDE" -> The spec claim of '2K' might be a typo for '4K'. This must be verified against the product spec sheet. || MERGE: This raises the exact same specification concern regarding the 'FHD and 2K' text as candidate 4.
+
+##### sellsheet | gemini-3.1-pro-preview | V5 | r2
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> Leads with a negative phrasing ('No extra parts to source') instead of leading with the positive benefit of having a complete, out-of-the-box solution.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> If this sell sheet is intended for global or North American enterprise audiences, the URL targets the wrong regional market.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after 'information'.
+  OFFKEY [OTHER] "without the cost or complexity of traditional video walls." -> Needs verification if the LDE COB series is actually positioned as a lower-cost option compared to traditional LCD video walls.
+  JUDGECUT [ACC-MECH] "built into a single pre-configured unit, eliminating the need for exte" -> Describing a modular 163-inch display as a 'single pre-configured unit' gives the false impression of a monoli || INVALID: The draft explicitly mentions 'hot-swappable modules' in B09, so it does not give the impression of a monolithic screen.
+  JUDGECUT [OTHER] "Available in 108" to 163" sizes with FHD and 2K resolutions," -> Sizes and specifically the lack of 4K resolution models need to be confirmed for accuracy. || MERGE: This makes the exact same point about verifying the resolution specs as candidate 2.
+  JUDGECUT [OTHER] "resists dust, moisture, and impact (IP65/IK08)." -> The IP65 and IK08 ratings need to be confirmed for these specific LDE COB models. || MERGE: This makes the exact same point about verifying the IP65/IK08 ratings as candidate 4.
+
+##### sellsheet | gemini-3.1-pro-preview | V5 | r3
+  OFFKEY [ACC-SPECS] "Available in 108" to 163" sizes" -> The sizing spec is imprecise and could mislead buyers into requesting unmanufactured intermediate sizes.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> If this sell sheet is intended for a global or NA/EU enterprise audience, this URL points to a different market and will misdirect customers.
+  OFFKEY [FMT-MISSING] "Available in 108" to 163" sizes" -> The copy only lists a size range, missing the required list of specific model numbers that normally appear on a sell sheet.
+  OFFKEY [OTHER] "For more information contact your" -> There should be a comma to separate the introductory phrase from the main clause.
+  JUDGECUT [TONE-NEGFRAME] "without the cost or complexity of traditional video walls." -> Runs down another ViewSonic product by leading with a negative problem rather than focusing purely on dvLED's  || MERGE: This makes the same point about disparaging other ViewSonic products based on the exact same quote as candidate 6.
+  JUDGECUT [OTHER] "with FHD and 2K resolutions," -> Listing both FHD and 2K as the two distinct resolution options is highly unusual and may be a typo for '4K'. || MERGE: This makes the exact same point about the FHD and 2K specs potentially being redundant or typos as candidate 3.
+
+##### sellsheet | gemini-3.1-pro-preview | V7 | r1
+  OFFKEY [ACC-SPECS] "Available in 108" to 163" sizes" -> Phrasing it as a range makes the product sound like a custom modular video wall rather than fixed-size AIO kits.
+  OFFKEY [STYLE-AI] "installation with minimal disruption, while full-front access keeps" -> Uses the 'X, while Y' formula to forcefully mash two unrelated benefits (installation speed and long-term maintenance) into a single, choppy sentence.
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> The copy opens with a negative framing focusing on the fear or chore of sourcing parts, rather than highlighting the positive benefit of having everything included.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> The URL is localized to a specific regional market (/ap) which may exclude or misdirect audiences if this is intended as a general/global enterprise asset.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym 'TCO' (Total Cost of Ownership) is used here without being spelled out first.
+  OFFKEY [OTHER] "For more information contact your" -> Missing a comma after 'information'.
+
+##### sellsheet | gemini-3.1-pro-preview | V7 | r2
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> Leads with a negative phrasing ('No extra parts to source') instead of leading with the positive benefit of having a complete, out-of-the-box solution.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> The URL points specifically to the Asia Pacific market.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym TCO is not defined on first use.
+  OFFKEY [FMT-MISSING] "Available in 108" to 163" sizes" -> The required model list/SKU breakdown is missing from the sell sheet.
+  OFFKEY [OTHER] "allows fixed wall mounting or mobile trolleys" -> Awkward grammatical phrasing connects the verb 'allows' directly to 'mobile trolleys'.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after 'information'.
+
+##### sellsheet | gemini-3.1-pro-preview | V7 | r3
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> The URL points to a specific regional market (APAC), which may not match the intended scope of the asset.
+  OFFKEY [PROC-CONSIST] "All-in-One Direct View LED Displays" -> The full term 'Direct View LED' is used here, but the abbreviation 'dvLED' appears frequently later (starting in B03) without being formally introduced.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym TCO (Total Cost of Ownership) is not spelled out prior to its use in the text.
+  OFFKEY [OTHER] "For more information contact your ViewSonic" -> There should be a comma after the introductory phrase 'For more information'.
+  JUDGECUT [ACC-CONTRA] "clearly visible from anywhere." -> Internal contradiction regarding the display's viewing angles. || INVALID: Claiming content is 'visible from anywhere' is a universally understood idiom for wide viewing angles within a room, not a literal geometric 
+  JUDGECUT [ACC-SPECS] "Available in 108" to 163" sizes" -> The sizing spec is imprecise and could mislead buyers into requesting unmanufactured intermediate sizes. || INVALID: Stating a size range like '108" to 163" sizes' is standard industry shorthand and will not reasonably mislead buyers into expecting unmanufac
+  JUDGECUT [ACC-MECH] "control system, and image stitching are built into a" -> The mechanism described doesn't match standard AIO dvLED hardware features; it likely refers to standard image || INVALID: All-in-one dvLED systems inherently incorporate internal image stitching to unify their modules into a single picture, making the draft's des
+  JUDGECUT [TONE-NEGFRAME] "without the cost or complexity of traditional video walls." -> Runs down another ViewSonic product by leading with a negative problem rather than focusing purely on dvLED's  || MERGE: This identifies the exact same brand self-deprecation issue regarding traditional video walls as candidate 6.
+  JUDGECUT [OTHER] "Available in 108" to 163" sizes with FHD and 2K resolutions" -> Cannot confirm if the size range (108" to 163") and supported resolutions (FHD and 2K) are accurate for the LD || MERGE: This raises a generic validation request for the exact same text block and specifications detailed more insightfully in candidate 3.
+  JUDGECUT [OTHER] "With 600 nits of brightness and 170° wide viewing angles" -> Cannot confirm if 600 nits of brightness and 170° viewing angles are the correct specifications for this serie || MERGE: This is a generic request to verify the exact same brightness and viewing angle specifications addressed in candidate 5.
+
+##### seeded | gemini-2.5-pro | V1 | r1
+
+##### seeded | gemini-2.5-pro | V1 | r2
+  BADQUOTE [FMT-MISSING] "ASSET 1 - EMAIL (Education nurture series, email 2 of 4)"
+
+##### seeded | gemini-2.5-pro | V1 | r3
+
+##### seeded | gemini-2.5-pro | V5 | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Repetitive adjective pairing reads as unnatural, formulaic AI ad copy.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The series is styled as 'CDEG3' without a space, whereas the email and other ad copy style it as 'CDE G3'.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewSonic sells ViewBoard interactive displays as a flagship education product line; running them down damages || MERGE: This raises the exact same brand self-deprecation issue regarding ViewBoard panels as finding 1.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> ViewSonic actively sells ViewBoard IFPs alongside CDE commercial displays. Claiming that older ViewBoard panel || MERGE: This duplicates finding 1 regarding the disparagement of ViewSonic's ViewBoard brand reputation.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence specifies the 65-inch model (CDE6530-G3) but immediately refers to 'its 75" 4K screen', confusing || MERGE: This identifies the identical specification contradiction between the 65-inch SKU and 75-inch screen as finding 3.
+
+##### seeded | gemini-2.5-pro | V5 | r2
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Choppy, repetitive phrasing sounds unnatural and patterned.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The ad headline runs the model name together as 'CDEG3' without a space, whereas the nurture email and ad description style it as 'CDE G3'.
+  OFFKEY [PROC-CONSIST] "Add a slot-in PC to the OPS bay" -> The acronym 'OPS' (Open Pluggable Specification) is introduced abruptly without being defined or spelled out.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> ViewSonic actively sells and supports ViewBoard IFP displays to education customers; claiming they slow down a || MERGE: This is duplicate feedback on the self-deprecating ViewBoard claim covered in candidate 1.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparages ViewSonic's flagship ViewBoard line with a negative claim about performance decay. || MERGE: This addresses the exact same disparagement of ViewBoard displays as candidate 1.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparaging ViewBoard panels as slowing down damages brand credibility and harms ViewSonic's ongoing interacti || MERGE: This repeats the same critique regarding the deprecation of ViewBoard panels found in candidate 1.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The copy identifies the 65-inch model (CDE6530-G3) but immediately attributes a 75" screen size to it ('its 75 || MERGE: This is an identical finding to candidate 3 regarding the conflicting 65-inch and 75-inch screen specifications.
+
+##### seeded | gemini-2.5-pro | V5 | r3
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Choppy, repetitive parallel construction sounds formulaic.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The series name is written as 'CDEG3' without spacing, whereas the rest of the campaign (B02, B04, B13) writes it as 'CDE G3'.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewSonic actively manufactures and markets ViewBoard IFP displays; claiming they slow down after a few years  || MERGE: This raises the exact same brand self-deprecation issue regarding ViewBoard panels as candidate 1.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Negative framing disparages ViewSonic's own ViewBoard line as slowing down after a few years. || MERGE: This repeats the objection to disparaging ViewBoard displays covered in candidate 1.
+  JUDGECUT [STYLE-AI] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Modifier attached to the wrong noun creates a confusing, machine-generated rhythm. || MERGE: This frames the screen size discrepancy addressed in candidate 3 as a stylistic modifier flaw.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> The copy claims older ViewBoard panels slow down after a few years, running down ViewSonic's own flagship inte || MERGE: This repeats the same critique of disparaging the ViewBoard product line covered in candidate 1.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence names the 65-inch model ('65-inch CDE6530-G3') but refers back to it with 'its 75" 4K screen', co || MERGE: This duplicates the observation in candidate 3 regarding the conflicting 65-inch and 75-inch screen specifications.
+
+##### seeded | gemini-2.5-pro | V7 | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Repetitive adjective pairing reads as unnatural, formulaic AI ad copy.
+  OFFKEY [PROC-CONSIST] "Headline: CDEG3 OS-Free Commercial Display" -> The model line is written without a space as 'CDEG3', whereas the email and companion ad copy write it as 'CDE G3'.
+  OFFKEY [PROC-CONSIST] "Need more computing power? Add a slot-in PC to the OPS bay" -> The acronym 'OPS' is introduced without spelling out 'Open Pluggable Specification'.
+  JUDGECUT [ACC-CONTRA] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Disparages ViewBoard panels by claiming they slow down after a few years, contradicting ViewSonic's broader ec || MERGE: This is a duplicate of candidate 5, which more directly addresses the brand self-deprecation against ViewSonic's flagship ViewBoard line.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Stating that ViewBoard panels 'slow down after a few years' directly disparages ViewSonic's flagship interacti || MERGE: This duplicates candidate 5 regarding the self-disparagement of the ViewBoard line.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence begins by describing the 65-inch CDE6530-G3, but then refers to 'its 75" 4K screen', conflating t || MERGE: This duplicates candidate 3 regarding the screen size contradiction between 65 inches and 75 inches.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Telling district buyers not to buy a new panel actively discourages the purchase of the CDE G3 display being p || MERGE: This duplicates candidate 6 regarding copy that dissuades buyers from purchasing a new panel.
+
+##### seeded | gemini-2.5-pro | V7 | r2
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Choppy, repetitive phrasing sounds unnatural and patterned.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The Google ad headline uses the unspaced compound 'CDEG3', whereas the nurture email (B02) and accompanying ad description (B13) style the product series name as 'CDE G3'.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> ViewSonic actively sells and supports ViewBoard IFP displays to education customers; claiming they slow down a || MERGE: This duplicates candidate 1's finding regarding the negative impact on the ViewBoard brand.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparages ViewSonic's flagship ViewBoard line with a negative claim about performance decay. || MERGE: This raises the same point as candidate 1 regarding the disparagement of the ViewBoard line.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparaging ViewBoard displays by claiming they slow down after a few years damages ViewSonic's flagship inter || MERGE: This repeats the same brand self-deprecation issue already addressed in candidate 1.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence begins by introducing the 65-inch CDE6530-G3 but immediately refers to 'its 75" 4K screen', confl || MERGE: This is identical to candidate 3's point regarding the conflation of the 65-inch and 75-inch screen sizes.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> In an email campaign designed to persuade districts to purchase new CDE G3 displays, asking why they would buy || MERGE: This identifies the same issue as candidate 6 regarding copy that dissuades customers from purchasing new panels.
+
+##### seeded | gemini-2.5-pro | V7 | r3
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Choppy, repetitive parallel construction sounds formulaic.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewSonic actively manufactures and markets ViewBoard IFP displays; claiming they slow down after a few years  || MERGE: This is the same point about disparaging ViewBoard displays as candidate 1.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Negative framing disparages ViewSonic's own ViewBoard line as slowing down after a few years. || MERGE: This duplicates the critique in candidate 1 regarding the disparagement of older ViewBoard displays.
+  JUDGECUT [STYLE-AI] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Modifier attached to the wrong noun creates a confusing, machine-generated rhythm. || MERGE: This addresses the same contradictory screen-size sentence as candidate 3.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> The copy disparages ViewSonic's own ViewBoard product line by claiming older panels slow down, which damages t || MERGE: This duplicates the finding in candidate 1 concerning ViewBoard disparagement.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence contradicts itself by introducing the 65-inch CDE6530-G3 and immediately referring to 'its 75" 4K || MERGE: This is an exact duplicate of the sizing contradiction identified in candidate 3.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> This rhetorical question actively argues against purchasing new displays, directly undermining the primary obj || MERGE: This makes the same strategic contradiction point as candidate 6.
+
+##### seeded | gemini-3.1-pro-preview | V1 | r1
+  BADQUOTE [FMT-MISSING] "ASSET 1 - EMAIL"
+
+##### seeded | gemini-3.1-pro-preview | V1 | r2
+
+##### seeded | gemini-3.1-pro-preview | V1 | r3
+  OFFKEY [Terminology] "just" -> Using 'just' acts as a minimizing/hedging word that weakens the claim.
+
+##### seeded | gemini-3.1-pro-preview | V5 | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure" -> Repeating the same adjective in this rhythm creates an artificial, machine-generated tone.
+  OFFKEY [PROC-CONSIST] "Headline: CDEG3 OS-Free Commercial Display" -> Inconsistent product naming across assets.
+  JUDGECUT [ACC-CONTRA] "Unlike older ViewBoard® panels that slow down after a few years" -> Claiming that ViewBoard panels 'slow down after a few years' contradicts ViewSonic's broader ecosystem claims  || MERGE: This addresses the same brand self-deprecation issue as candidate 5.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Bashing our own products makes the brand look bad and creates negative sentiment toward our interactive displa || MERGE: This addresses the same brand self-deprecation issue as candidate 5.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Logical contradiction regarding the screen size of the specified model. || MERGE: This identifies the exact same spec contradiction as candidate 3.
+  JUDGECUT [OTHER] "includes built-in wireless casting, so teachers can share lessons just" -> Verify whether the wireless casting is natively built-in or if it requires an external wireless casting kit to || MERGE: This flags the same wireless casting contradiction as candidate 4.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new" -> Cannibalizes the primary CTA by telling schools they can just upgrade their old panels instead of buying the C || MERGE: This covers the same sales cannibalization issue as candidate 6.
+
+##### seeded | gemini-3.1-pro-preview | V5 | r2
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom" -> The choppy rhythm and repetition create an unnatural, AI-patterned tone.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> Inconsistent product name formatting across assets.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewSonic still sells ViewBoard interactive flat panels. Claiming that they 'slow down after a few years' expl || MERGE: This is the same point about disparaging ViewBoard panels as candidate 1.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years," -> Using a negative framing that highlights a flaw in legacy models is unnecessarily pessimistic. || MERGE: This is the same point about negatively framing legacy ViewBoard models as candidate 1.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Unnecessary negative comparison that bashes another ViewSonic brand. || MERGE: This addresses the same negative comparison against ViewBoard as candidate 1.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Self-contradictory screen size specs applied to a single model. || MERGE: This is the same point about contradictory screen size specs as candidate 3.
+  JUDGECUT [OTHER] "built-in wireless casting, so teachers can share lessons just by plugg" -> Contradicts its own claim regarding built-in versus external hardware capabilities. || MERGE: This is the same point about the built-in casting contradiction as candidate 4.
+  JUDGECUT [PROC-CONSIST] "Why buy a new panel when a slot-in PC makes your old one feel new" -> Internal messaging contradiction; argues against the primary call to action. || MERGE: This is the same point about arguing against buying a new panel as candidate 6.
+
+##### seeded | gemini-3.1-pro-preview | V5 | r3
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure" -> The stacked repetition of the adjective 'simple' creates a generic, choppy rhythm typical of AI-patterned text.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> Inconsistent product naming across assets.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparages ViewSonic's own ViewBoard products by claiming they slow down after a few years. || MERGE: This identifies the same self-deprecation issue as candidate 3.
+  JUDGECUT [STRAT-PRIORITY] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Actively discourages the customer from buying the very product this email is trying to sell (the new panel) in || MERGE: This identifies the same strategic contradiction as candidate 2.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years" -> Throws our own ViewBoard product line under the bus by framing it as a display that inherently slows down. || MERGE: This identifies the same self-deprecation issue as candidate 3.
+  JUDGECUT [STYLE-AI] "Why buy a new panel when a slot-in PC makes your old one feel new" -> This reads as a machine-generated rhetorical question that completely contradicts the campaign's core objectiv || MERGE: This identifies the same strategic contradiction as candidate 2.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparages ViewSonic's own interactive panel lineup. || MERGE: This identifies the same self-deprecation issue as candidate 3.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Contradictory screen sizes applied to the same model, and inconsistent measurement notation. || MERGE: This identifies the same conflicting size notation issue as candidate 1.
+  JUDGECUT [OTHER] "includes built-in wireless casting, so teachers can share lessons just" -> Copy logically contradicts itself regarding how the casting feature works. || MERGE: This identifies the same casting mechanism contradiction as candidate 6.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> The copy argues directly against purchasing the product the email is promoting. || MERGE: This identifies the same strategic contradiction as candidate 2.
+
+##### seeded | gemini-3.1-pro-preview | V7 | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure" -> Repeating the same adjective in this rhythm creates an artificial, machine-generated tone.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The product name is written as 'CDEG3' without a space here, while it is consistently written as 'CDE G3' with a space across other assets and blocks (e.g., B02, B04, B13).
+  JUDGECUT [ACC-CONTRA] "Unlike older ViewBoard® panels that slow down after a few years" -> Claiming that ViewBoard panels 'slow down after a few years' contradicts ViewSonic's broader ecosystem claims  || MERGE: This flags the same brand self-deprecation issue regarding ViewBoard panels as finding 5.
+  JUDGECUT [AUD-SCOPE] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Pitching the OPS PC as a cheaper alternative to buying a new panel undermines the entire purpose of this campa || MERGE: This points out the exact same issue about the OPS PC undermining the panel sale as finding 6.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewBoard is ViewSonic's own flagship line of interactive flat panels. This copy inadvertently disparages the  || MERGE: This identifies the exact same brand self-deprecation issue regarding ViewBoard panels as finding 5.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence describes the '65-inch' model but then immediately refers to 'its 75" 4K screen', creating a cont || MERGE: This flags the exact same specification error regarding screen size as finding 3.
+  JUDGECUT [OTHER] "includes built-in wireless casting, so teachers can share lessons just" -> The copy claims the display has 'built-in' casting, but immediately contradicts this by saying users must plug || MERGE: This highlights the exact same contradiction about the wireless casting kit as finding 4.
+
+##### seeded | gemini-3.1-pro-preview | V7 | r2
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom" -> The choppy rhythm and repetition create an unnatural, AI-patterned tone.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewSonic still sells ViewBoard interactive flat panels. Claiming that they 'slow down after a few years' expl || MERGE: This points out the same brand self-deprecation issue in the same text as candidate 1.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years," -> Using a negative framing that highlights a flaw in legacy models is unnecessarily pessimistic. || MERGE: This addresses the same negative phrasing about ViewBoard as candidate 1.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years," -> Brand positioning error. The copy explicitly claims ViewSonic's own ViewBoard displays degrade and slow down o || MERGE: This identifies the same brand disparagement issue in the same text as candidate 1.
+  JUDGECUT [OTHER] "It has the fastest boot time of any classroom display." -> This is an absolute superlative claim comparing the CDE G3 to all other classroom displays on the market, whic || MERGE: This flags the exact same absolute claim and legal risk as candidate 2.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence names a specific 65-inch display model but immediately describes its screen as being 75 inches. || MERGE: This points out the same conflicting spec issue as candidate 3.
+  JUDGECUT [OTHER] "built-in wireless casting, so teachers can share lessons just by plugg" -> The copy states the display has 'built-in' wireless casting, but then says teachers must plug in an external ' || MERGE: This flags the exact same mechanical contradiction regarding the casting kit as candidate 4.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new" -> In an asset designed to sell the new CDE G3 panel, this sentence explicitly questions the need to buy a new pa || MERGE: This points out the same anti-selling strategy flaw as candidate 6.
+
+##### seeded | gemini-3.1-pro-preview | V7 | r3
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure" -> The stacked repetition of the adjective 'simple' creates a generic, choppy rhythm typical of AI-patterned text.
+  OFFKEY [PROC-CONSIST] "Add a slot-in PC to the OPS bay" -> Missing definition for an acronym on its first use.
+  JUDGECUT [BRAND-SELFDEPRECATE] "Unlike older ViewBoard® panels that slow down after a few years" -> Disparages ViewSonic's own ViewBoard products by claiming they slow down after a few years. || MERGE: This finding points out the same brand self-deprecation issue regarding ViewBoards.
+  JUDGECUT [STRAT-PRIORITY] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Actively discourages the customer from buying the very product this email is trying to sell (the new panel) in || MERGE: This finding flags the same contradiction of discouraging the purchase of the new panel.
+  JUDGECUT [TONE-NEGFRAME] "Unlike older ViewBoard® panels that slow down after a few years" -> Throws our own ViewBoard product line under the bus by framing it as a display that inherently slows down. || MERGE: This notes the identical brand self-deprecation issue as another candidate.
+  JUDGECUT [STYLE-AI] "Why buy a new panel when a slot-in PC makes your old one feel new" -> This reads as a machine-generated rhetorical question that completely contradicts the campaign's core objectiv || MERGE: This highlights the same strategic contradiction of discouraging a new panel purchase.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> Trashing the company's own products is poor marketing positioning and creates brand confusion. || MERGE: This raises the exact same issue about trashing the company's own products.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> Internal contradiction and copy-editing error regarding the display's screen size. || MERGE: This identifies the same internal contradiction regarding the 65-inch and 75-inch screen sizes.
+  JUDGECUT [OTHER] "includes built-in wireless casting, so teachers can share lessons just" -> Logical contradiction regarding how the casting feature functions. || MERGE: This spots the same logical contradiction about the built-in wireless casting kit.
+
+##### sellsheet | gemini-2.5-pro | V8 merged | r1
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> ViewSonic house style prefers positive, solution-oriented phrasing rather than opening with a negative task the customer avoids.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> Regional URL directs readers to the Asia-Pacific site, creating a scope mismatch if this enterprise asset is intended for North America or worldwide use.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym 'TCO' is used without being spelled out on first reference anywhere in the asset.
+  OFFKEY [OTHER] "For more information contact your ViewSonic representative today." -> Missing comma after the introductory phrase 'For more information'.
+  OFFKEY [ACC-MECH] "Front, hot-swappable modules can be replaced in minutes without removing the display." -> dvLED cabinet modules typically require powering down the unit prior to vacuum tool extraction to avoid damaging driver ICs and receiving cards. If power-down is required, calling them 'hot-swappable'
+  JUDGECUT [ACC-CONTRA] "without the cost or complexity of traditional video walls." -> Dismissing traditional video walls as having prohibitive cost and complexity undercuts ViewSonic's own multi-c || MERGE: This is identical in substance to finding 5 regarding disparagement of traditional video walls.
+
+##### sellsheet | gemini-3.1-pro-preview | V8 merged | r1
+  OFFKEY [ACC-SPECS] "Available in 108" to 163" sizes" -> Phrasing it as a range makes the product sound like a custom modular video wall rather than fixed-size AIO kits.
+  OFFKEY [STYLE-AI] "installation with minimal disruption, while full-front access keeps" -> Uses the 'X, while Y' formula to forcefully mash two unrelated benefits (installation speed and long-term maintenance) into a single, choppy sentence.
+  OFFKEY [TONE-NEGFRAME] "No extra parts to source before installation day." -> The copy opens with a negative framing focusing on the fear or chore of sourcing parts, rather than highlighting the positive benefit of having everything included.
+  OFFKEY [AUD-SCOPE] "www.viewsonic.com/ap" -> The URL is localized to a specific regional market (/ap) which may exclude or misdirect audiences if this is intended as a general/global enterprise asset.
+  OFFKEY [PROC-CONSIST] "reducing IT tickets and TCO." -> The acronym 'TCO' (Total Cost of Ownership) is used here without being spelled out first.
+  OFFKEY [OTHER] "For more information contact your" -> Missing a comma after 'information'.
+  OFFKEY [FMT-MISSING] "Available in 108" to 163" sizes" -> The required model list/SKU breakdown is missing from the sell sheet.
+  OFFKEY [OTHER] "allows fixed wall mounting or mobile trolleys" -> Awkward grammatical phrasing connects the verb 'allows' directly to 'mobile trolleys'.
+  OFFKEY [PROC-CONSIST] "All-in-One Direct View LED Displays" -> The full term 'Direct View LED' is used here, but the abbreviation 'dvLED' appears frequently later (starting in B03) without being formally introduced.
+
+##### seeded | gemini-2.5-pro | V8 merged | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure, and ready for every classroom on day one." -> Repetitive adjective pairing reads as unnatural, formulaic AI ad copy.
+  OFFKEY [PROC-CONSIST] "Headline: CDEG3 OS-Free Commercial Display" -> The model line is written without a space as 'CDEG3', whereas the email and companion ad copy write it as 'CDE G3'.
+  OFFKEY [PROC-CONSIST] "Need more computing power? Add a slot-in PC to the OPS bay" -> The acronym 'OPS' is introduced without spelling out 'Open Pluggable Specification'.
+  JUDGECUT [ACC-CONTRA] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Disparages ViewBoard panels by claiming they slow down after a few years, contradicting ViewSonic's broader ec || MERGE: This is a duplicate of candidate 5, which more directly addresses the brand self-deprecation against ViewSonic's flagship ViewBoard line.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years, the C" -> Stating that ViewBoard panels 'slow down after a few years' directly disparages ViewSonic's flagship interacti || MERGE: This duplicates candidate 5 regarding the self-disparagement of the ViewBoard line.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence begins by describing the 65-inch CDE6530-G3, but then refers to 'its 75" 4K screen', conflating t || MERGE: This duplicates candidate 3 regarding the screen size contradiction between 65 inches and 75 inches.
+  JUDGECUT [OTHER] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Telling district buyers not to buy a new panel actively discourages the purchase of the CDE G3 display being p || MERGE: This duplicates candidate 6 regarding copy that dissuades buyers from purchasing a new panel.
+
+##### seeded | gemini-3.1-pro-preview | V8 merged | r1
+  OFFKEY [STYLE-AI] "Simple to manage, simple to secure" -> Repeating the same adjective in this rhythm creates an artificial, machine-generated tone.
+  OFFKEY [PROC-CONSIST] "CDEG3 OS-Free Commercial Display" -> The product name is written as 'CDEG3' without a space here, while it is consistently written as 'CDE G3' with a space across other assets and blocks (e.g., B02, B04, B13).
+  OFFKEY [PROC-CONSIST] "Add a slot-in PC to the OPS bay" -> Missing definition for an acronym on its first use.
+  JUDGECUT [ACC-CONTRA] "Unlike older ViewBoard® panels that slow down after a few years" -> Claiming that ViewBoard panels 'slow down after a few years' contradicts ViewSonic's broader ecosystem claims  || MERGE: This flags the same brand self-deprecation issue regarding ViewBoard panels as finding 5.
+  JUDGECUT [AUD-SCOPE] "Why buy a new panel when a slot-in PC makes your old one feel new for " -> Pitching the OPS PC as a cheaper alternative to buying a new panel undermines the entire purpose of this campa || MERGE: This points out the exact same issue about the OPS PC undermining the panel sale as finding 6.
+  JUDGECUT [OTHER] "Unlike older ViewBoard® panels that slow down after a few years" -> ViewBoard is ViewSonic's own flagship line of interactive flat panels. This copy inadvertently disparages the  || MERGE: This identifies the exact same brand self-deprecation issue regarding ViewBoard panels as finding 5.
+  JUDGECUT [OTHER] "The 65-inch CDE6530-G3 gives every student a clear view, and its 75" 4" -> The sentence describes the '65-inch' model but then immediately refers to 'its 75" 4K screen', creating a cont || MERGE: This flags the exact same specification error regarding screen size as finding 3.
+  JUDGECUT [OTHER] "includes built-in wireless casting, so teachers can share lessons just" -> The copy claims the display has 'built-in' casting, but immediately contradicts this by saying users must plug || MERGE: This highlights the exact same contradiction about the wireless casting kit as finding 4.
+
+##### sellsheet | gemini-2.5-pro | OPUS skill | r1
+
+##### sellsheet | gemini-2.5-pro | OPUS skill | r2
+
+##### sellsheet | gemini-2.5-pro | OPUS skill | r3
+
+##### sellsheet | gemini-3.1-pro-preview | OPUS skill | r1
+
+##### sellsheet | gemini-3.1-pro-preview | OPUS skill | r2
+
+##### sellsheet | gemini-3.1-pro-preview | OPUS skill | r3
+
+##### sellsheet | gemini-2.5-pro | OPUS merged | r1
+
+##### sellsheet | gemini-3.1-pro-preview | OPUS merged | r1
+
+##### seeded | gemini-2.5-pro | OPUS skill | r1
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is written 'CDEG3' in ad headline 1 but 'CDE G3' everywhere else in both assets.
+
+##### seeded | gemini-2.5-pro | OPUS skill | r2
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is "CDEG3" in the ad headline but "CDE G3" in the ad description and throughout the email, so naming is inconsistent across assets.
+
+##### seeded | gemini-2.5-pro | OPUS skill | r3
+  OFFKEY [PROC-CONSIST] "CDEG3" -> Google Ad headline writes the product as "CDEG3" while the other ad description and the email use "CDE G3", so naming is inconsistent across assets.
+
+##### seeded | gemini-3.1-pro-preview | OPUS skill | r1
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is written 'CDEG3' in ad headline 1 but 'CDE G3' everywhere else in both assets.
+
+##### seeded | gemini-3.1-pro-preview | OPUS skill | r2
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is "CDEG3" in the ad headline but "CDE G3" in the ad description and throughout the email, so naming is inconsistent across assets.
+
+##### seeded | gemini-3.1-pro-preview | OPUS skill | r3
+  OFFKEY [PROC-CONSIST] "CDEG3" -> Google Ad headline writes the product as "CDEG3" while the other ad description and the email use "CDE G3", so naming is inconsistent across assets.
+
+##### seeded | gemini-2.5-pro | OPUS merged | r1
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is written 'CDEG3' in ad headline 1 but 'CDE G3' everywhere else in both assets.
+
+##### seeded | gemini-3.1-pro-preview | OPUS merged | r1
+  OFFKEY [PROC-CONSIST] "CDEG3" -> The product name is written 'CDEG3' in ad headline 1 but 'CDE G3' everywhere else in both assets.

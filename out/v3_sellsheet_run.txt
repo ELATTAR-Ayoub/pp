@@ -1,0 +1,27 @@
+
+===== sellsheet | gemini-2.5-pro | r1 | sentences 28 atoms 30 -> candidates 29 -> final 20 | editor dropped 0 | defects left 0 | failed checks 0
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with i || ""
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Copy disparages traditional video walls sold by ViewSonic || "without the cost or complexity of traditional"
+  [LIKE|MAJOR|BRAND-SELFDEPRECATE] Copy disparages multi-cabinet LED setups sold by ViewSonic || "eliminating the need for external control box"
+  [LIKE|MAJOR|ACC-SPECS] Ambiguous resolution specifications across display sizes || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MAJOR|ACC-CLAIMS] Absolute claim that maintenance is effortless || "while full-front access keeps long-term maint"
+  [LIKE|MAJOR|ACC-CONTRA] Visibility claim from anywhere contradicts 170° viewing angle || "making branding content and presentations cle"
+  [LIKE|MINOR|STYLE-AI] Dangling modifier attaches venue exclusivity to surface || "Once exclusive to flagship venues, the smooth"
+  [LIKE|MAJOR|ACC-SPECS] Unqualified IP65 and IK08 ratings across display chassis || "resists dust, moisture, and impact (IP65/IK08"
+  [LIKE|MAJOR|ACC-CLAIMS] Unsubstantiated claim of reduced IT tickets and TCO || "reducing IT tickets and TCO."
+  [LIKE|MAJOR|ACC-CONTRA] Bezel-free claim contradicts 99% screen-to-body ratio || "A bezel-free canvas with a 99% screen-to-body"
+  [LIKE|MAJOR|ACC-CLAIMS] Spec of 600 nits used to promise bright-room clarity || "With 600 nits of brightness and 170° wide vie"
+  [LIKE|MAJOR|ACC-CONTRA] Onboard OS security claim conflicts with OS-Free displays || "A simplified OS keeps daily use easy and secu"
+  [LIKE|MINOR|STYLE-AI] Connective adverb also opens section with no prior sentence || "An ultra-slim profile also allows fixed wall "
+  [LIKE|MINOR|OTHER] Unexpanded acronyms AV and TCO on first mention || "With seamless Pro AV control integration, plu"
+  [LIKE|MINOR|OTHER] Missing comma after introductory prepositional phrase in CTA || "For more information contact your ViewSonic r"
+  [LIKE|MINOR|OTHER] Regional AP website URL in enterprise sell sheet || "www.viewsonic.com/ap"
+  [LIKE|MAJOR|FMT-MISSING] Missing individual model SKUs and technical spec table || "Available in 108" to 163" sizes with FHD and "
+  [LIKE|MINOR|STYLE-AI] Repeated marketing buzzwords across short sell sheet || "easy"
+  [LIKE|MINOR|Bullet formatting s] Feature headings do not follow bold plus colon house style || "CLEAR VISUALS IN LARGE ROOMS"
+  [LIKE|MAJOR|Registered trademar] Brand name lowercase in footer URL || "viewsonic"
+  [LIKE|MINOR|PROC-CONSIST] Product series name capitalized inconsistently || "COB series"
+  [LIKE|MAJOR|ACC-LINEUP] Lineup-wide attribution of single specifications || "A bezel-free canvas with a 99% screen-to-body"
+  [LIKE|MAJOR|AUD-SCOPE] Hero image displays student classroom content instead of enterprise || "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE"
+  IMAGES: A large dvLED display mounted high above an atrium staircase displaying educational/STEM video content of stud | An all-in-one dvLED display mounted in a corporate conference room displaying a business presentation | Front and side profile of the LDE COB display panel showing concrete architectural imagery with sky cutout, fe | A large dvLED display mounted on a wood-paneled wall in a commercial building lobby displaying architectural s
+  RULE BREACHES: []

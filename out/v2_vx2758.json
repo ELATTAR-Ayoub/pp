@@ -1,0 +1,628 @@
+[
+ {
+  "doc": "vx2758",
+  "model": "gemini-2.5-pro",
+  "run": "r1",
+  "findings": [
+   {
+    "source": "code",
+    "category": "TERMINOLOGY",
+    "asset": "Play",
+    "block_id": "B09",
+    "quote": "smart displays",
+    "problem": "Avoid — risk of brand confusion with competitor 'SMART', and miscategorizing ViewSonic displays as consumer Smart TVs",
+    "fix": "commercial displays",
+    "rule_term": "smart displays",
+    "context": "...Pro creator monitor you can buy today Description: ColorPro smart displays for creators. Order the ColorPro VP2786 now....",
+    "tier": "CONFIRMED",
+    "citation_check": "PASS",
+    "section": "Terminology"
+   },
+   {
+    "source": "code",
+    "category": "FORMAT",
+    "asset": "Work",
+    "block_id": "B02",
+    "quote": "ViewBoard",
+    "problem": "Registered trademark symbol placement: 'ViewBoard' at position 27 — symbol missing",
+    "fix": "",
+    "rule_name": "Registered trademark symbol placement",
+    "tier": "CONFIRMED",
+    "section": "Format"
+   },
+   {
+    "source": "code",
+    "category": "FORMAT",
+    "asset": "Play",
+    "block_id": "",
+    "quote": "",
+    "problem": "On-image headline present for social/display assets: No match for any of: ['on-image headline', 'headline']",
+    "fix": "",
+    "rule_name": "On-image headline present for social/display assets",
+    "tier": "CONFIRMED",
+    "section": "Format"
+   },
+   {
+    "source": "code",
+    "category": "FORMAT",
+    "asset": "Play",
+    "block_id": "B06",
+    "quote": "ViewSonic",
+    "problem": "Registered trademark symbol placement: 'ViewSonic' at position 96 — symbol missing",
+    "fix": "",
+    "rule_name": "Registered trademark symbol placement",
+    "tier": "CONFIRMED",
+    "section": "Format"
+   },
+   {
+    "source": "code",
+    "category": "FORMAT",
+    "asset": "Play",
+    "block_id": "B08",
+    "quote": "The fastest ColorPro creator monitor you can buy today",
+    "problem": "Google Ads headline length: \"The fastest ColorPro creator monitor you can buy today\" is 54 characters — exceeds 30 character limit by 24",
+    "fix": "",
+    "rule_name": "Google Ads headline length",
+    "tier": "CONFIRMED",
+    "section": "Format"
+   },
+   {
+    "source": "code+llm",
+    "lens": "legal",
+    "category": "LEGAL-DISCLAIMER",
+    "asset": "Work",
+    "block_id": "",
+    "quote": "",
+    "problem": "No legal disclaimer in this asset. Applicable variant: \"Email — standard\". Disclaimer is missing from draft. Correct variant: Email — standard.",
+    "fix": "Add the \"Email — standard\" disclaimer (not inserted automatically, per the skill).",
+    "tier": "CONFIRMED",
+    "section": "Format"
+   },
+   {
+    "title": "Brand name ViewSonic misspelled with lowercase s in subject line",
+    "quote": "Viewsonic",
+    "related_quote": "",
+    "description": "The brand name 'ViewSonic' is improperly written as 'Viewsonic' with a lowercase 's' in the email subject line, violating corporate brand standards.",
+    "explanation": "ViewSonic brand identity guidelines mandate CamelCase capitalization with an uppercase 'V' and uppercase 'S'. Publishing customer-facing copy with an incorrect corporate brand name undermines professionalism and damages brand credibility across marketing channels.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Change 'Viewsonic' to 'ViewSonic'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     1,
+     17,
+     30,
+     35
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The brand name 'ViewSonic' is improperly written as 'Viewsonic' with a lowercase 's' in the email subject line, violating corporate brand standards.",
+    "block_id": "B02",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Subject line ViewBoard conflicts with preheader ColorPro",
+    "quote": "Meet the new ViewBoard from Viewsonic",
+    "related_quote": "Work, game and create on the move with a ColorPro monitor",
+    "description": "The subject line announces a new ViewBoard interactive display, while the preheader immediately pivots to promoting a portable ColorPro creator monitor within the same email asset.",
+    "explanation": "Under ACC-CONTRA, copy within a single asset must not introduce competing or unrelated product lines across adjacent fields. Promoting an interactive flat panel and a portable monitor simultaneously disorients the recipient before opening and undermines email conversion goals.",
+    "rule_source": "ACC-CONTRA",
+    "fix": "Align the preheader with the ViewBoard subject line (e.g., 'Empower active learning and collaboration in every classroom').",
+    "severity": "MAJOR",
+    "source_ids": [
+     2,
+     20,
+     27
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CONTRA",
+    "problem": "The subject line announces a new ViewBoard interactive display, while the preheader immediately pivots to promoting a portable ColorPro creator monitor within the same email asset.",
+    "block_id": "B02",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "ColorPro creator monitor positioned for gaming",
+    "quote": "Work, game and create on the move with a ColorPro monitor",
+    "related_quote": "",
+    "description": "The preheader promotes gaming on a ColorPro monitor by stating 'Work, game and create', conflating the professional creator vertical with consumer gaming.",
+    "explanation": "Under TONE-VERTICAL and BRAND-SELFDEPRECATE, marketing ColorPro monitors for gaming dilutes ColorPro's color-critical professional positioning and undermines ViewSonic's dedicated gaming lines (OMNI, VX, and XG series), which are specifically engineered for gaming performance.",
+    "rule_source": "TONE-VERTICAL",
+    "fix": "Remove 'game' and focus on professional creative tasks: 'Work and create on the move with a ColorPro monitor'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     3,
+     21
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "TONE-VERTICAL",
+    "problem": "The preheader promotes gaming on a ColorPro monitor by stating 'Work, game and create', conflating the professional creator vertical with consumer gaming.",
+    "block_id": "B03",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Education headline uses Smarter evoking competitor SMART",
+    "quote": "Smarter classrooms start here",
+    "related_quote": "",
+    "description": "The headline leads with 'Smarter classrooms' in an education classroom context, creating phonetic and brand association with direct interactive display competitor SMART Technologies.",
+    "explanation": "Under BRAND-CONFUSE and ViewSonic terminology guidance, using 'smart' or 'smarter' in K-12 and education assets risks confusing prospective buyers with competitor SMART Technologies and diluting ViewBoard brand identity in the interactive display category.",
+    "rule_source": "BRAND-CONFUSE",
+    "fix": "Revise to avoid the competitor association: 'Connected classrooms start here' or 'Next-generation classrooms start here'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     4,
+     23
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "BRAND-CONFUSE",
+    "problem": "The headline leads with 'Smarter classrooms' in an education classroom context, creating phonetic and brand association with direct interactive display competitor SMART Technologies.",
+    "block_id": "B04",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unsubstantiated superlative claim world's best interactive display",
+    "quote": "The ViewBoard IFP6552 is the world's best interactive display.",
+    "related_quote": "",
+    "description": "The body copy asserts that the IFP6552 is 'the world's best interactive display' without citing any third-party testing, industry awards, standardized benchmark, or verified research data.",
+    "explanation": "Under ACC-CLAIMS, absolute superlatives cannot be published without verifiable external testing data or accredited third-party benchmark citations. Making ungrounded 'world's best' claims exposes ViewSonic to regulatory penalties and competitor legal challenges.",
+    "rule_source": "ACC-CLAIMS",
+    "fix": "Replace the superlative with concrete capability messaging: 'The ViewBoard IFP6552 delivers intuitive collaboration for modern classrooms.'",
+    "severity": "MAJOR",
+    "source_ids": [
+     5,
+     12
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CLAIMS",
+    "problem": "The body copy asserts that the IFP6552 is 'the world's best interactive display' without citing any third-party testing, industry awards, standardized benchmark, or verified research data.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Brand name ViewSonic misspelled with lowercase s in social post",
+    "quote": "Viewsonic",
+    "related_quote": "",
+    "description": "The brand name 'ViewSonic' is misspelled as 'Viewsonic' with a lowercase 's' in the VX2758 social post copy, failing to follow corporate casing standards.",
+    "explanation": "Brand governance rules dictate that ViewSonic must always be rendered with CamelCase capitalization using an uppercase 'V' and uppercase 'S'. Inconsistent or lowercased brand naming in public social posts weakens corporate identity and appears unproofed.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Change 'Viewsonic' to 'ViewSonic'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     6,
+     31,
+     36
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The brand name 'ViewSonic' is misspelled as 'Viewsonic' with a lowercase 's' in the VX2758 social post copy, failing to follow corporate casing standards.",
+    "block_id": "B02",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Response time specification lacks measurement standard",
+    "quote": "1 ms response time",
+    "related_quote": "",
+    "description": "The copy cites a '1 ms response time' without specifying whether this represents MPRT (Moving Picture Response Time) or GtG (Gray-to-Gray) testing standards.",
+    "explanation": "Under ACC-SPECS, monitor response time figures must specify the exact measurement methodology (e.g., 1 ms MPRT or 1 ms GtG). Omitting the test standard creates technical ambiguity that leaves the claim unverifiable and potentially misleads gaming consumers.",
+    "rule_source": "ACC-SPECS",
+    "fix": "Specify the exact measurement metric: '1 ms (MPRT) response time' or '1 ms (GtG) response time'.",
+    "severity": "MINOR",
+    "source_ids": [
+     7,
+     16
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-SPECS",
+    "problem": "The copy cites a '1 ms response time' without specifying whether this represents MPRT (Moving Picture Response Time) or GtG (Gray-to-Gray) testing standards.",
+    "block_id": "B06",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Direct comparative claim naming competitor Samsung",
+    "quote": "Faster than Samsung.",
+    "related_quote": "",
+    "description": "The post explicitly names competitor Samsung and claims superiority ('Faster') without citing specific comparative SKUs, test conditions, or verifiable benchmark data.",
+    "explanation": "Under ACC-CLAIMS and comparative advertising policies, naming specific competitors directly is prohibited without rigorous, documented legal substantiation. Copy must use generic phrases like 'competitive displays' supported by verified testing to avoid legal exposure.",
+    "rule_source": "ACC-CLAIMS",
+    "fix": "Replace the competitor comparison with an objective performance statement: 'Engineered for ultra-fast, responsive gaming performance.'",
+    "severity": "MAJOR",
+    "source_ids": [
+     8,
+     13
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CLAIMS",
+    "problem": "The post explicitly names competitor Samsung and claims superiority ('Faster') without citing specific comparative SKUs, test conditions, or verifiable benchmark data.",
+    "block_id": "B06",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unsubstantiated superlative claim fastest ColorPro monitor",
+    "quote": "The fastest ColorPro creator monitor you can buy today",
+    "related_quote": "",
+    "description": "The ad headline claims the product is the 'fastest' creator monitor available today without citing refresh rates, response times, or benchmark test results to substantiate speed.",
+    "explanation": "Under ACC-CLAIMS, superlative claims using '-est' terms require literal technical verification and documented test data. Furthermore, speed is primarily a gaming performance metric, whereas ColorPro creator monitors prioritize color accuracy, gamut coverage, and hardware calibration.",
+    "rule_source": "ACC-CLAIMS",
+    "fix": "Reframe around creator-centric value propositions: 'Precision Color Performance for Demanding Creators'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     9,
+     14
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CLAIMS",
+    "problem": "The ad headline claims the product is the 'fastest' creator monitor available today without citing refresh rates, response times, or benchmark test results to substantiate speed.",
+    "block_id": "B08",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "ColorPro professional monitor miscategorized as smart display",
+    "quote": "ColorPro smart displays for creators.",
+    "related_quote": "Order the ColorPro VP2786 now.",
+    "description": "The ad description categorizes ColorPro monitors as 'smart displays', misidentifying a precision color-critical desktop computer monitor line as an integrated smart screen or signage display.",
+    "explanation": "Under ACC-MECH and ACC-SPECS, ColorPro units such as the VP2786 are high-end professional monitors, not consumer smart displays or commercial digital signage panels. Mislabeling product hardware confuses prospective creative buyers regarding the display's actual functionality.",
+    "rule_source": "ACC-MECH",
+    "fix": "Replace 'smart displays' with 'professional monitors': 'ColorPro professional monitors for creators.'",
+    "severity": "MAJOR",
+    "source_ids": [
+     10
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-MECH",
+    "problem": "The ad description categorizes ColorPro monitors as 'smart displays', misidentifying a precision color-critical desktop computer monitor line as an integrated smart screen or signage display.",
+    "block_id": "B09",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Platform name myViewBoard rendered in all lowercase",
+    "quote": "myviewboard",
+    "related_quote": "",
+    "description": "The software ecosystem name 'myViewBoard' is written in all-lowercase letters as 'myviewboard', failing to follow official corporate brand casing standards.",
+    "explanation": "Under PROC-CONSIST and brand governance guidelines, ViewSonic's software suite must always appear with branded camelCase capitalization as 'myViewBoard'. Displaying the platform name in all lowercase letters appears unproofed and weakens trademark distinctiveness.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Change 'myviewboard' to 'myViewBoard'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     11,
+     18,
+     34,
+     37
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The software ecosystem name 'myViewBoard' is written in all-lowercase letters as 'myviewboard', failing to follow official corporate brand casing standards.",
+    "block_id": "B10",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Incomplete ColorPro model designation missing SKU suffix",
+    "quote": "Order the ColorPro VP2786 now.",
+    "related_quote": "",
+    "description": "The model number is cited as 'VP2786' without its full official SKU suffix (such as 'VP2786-4K'), leaving the exact display hardware configuration ambiguous for purchasing customers.",
+    "explanation": "Under ACC-SPECS, product references in transactional or direct-response marketing must use full, accurate SKU numbers rather than truncated model names so prospective buyers can reliably identify, verify, and order the exact hardware configuration.",
+    "rule_source": "ACC-SPECS",
+    "fix": "Update 'ColorPro VP2786' to its official full model SKU: 'ColorPro VP2786-4K'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     15
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-SPECS",
+    "problem": "The model number is cited as 'VP2786' without its full official SKU suffix (such as 'VP2786-4K'), leaving the exact display hardware configuration ambiguous for purchasing customers.",
+    "block_id": "B09",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Informal double exclamation mark in social copy",
+    "quote": "The VX2758 from Viewsonic has a 1 ms response time!!",
+    "related_quote": "",
+    "description": "The social post copy terminates with double exclamation points ('!!'), introducing informal and non-standard punctuation into published marketing communications.",
+    "explanation": "Under PROC-CONSIST and brand editorial standards, professional marketing copy prohibits informal double punctuation such as '!!'. Punctuation should be restrained, using a single exclamation point or a standard period to maintain brand credibility.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Replace '!!' with a single period or a single exclamation mark.",
+    "severity": "MINOR",
+    "source_ids": [
+     19
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The social post copy terminates with double exclamation points ('!!'), introducing informal and non-standard punctuation into published marketing communications.",
+    "block_id": "B06",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Missing registered trademark symbol on first mention of ColorPro",
+    "quote": "ColorPro",
+    "related_quote": "",
+    "description": "The registered trademark symbol is missing on the first mention of the proprietary ColorPro brand name in the email preheader and creator ad copy.",
+    "explanation": "Under LEGAL-TM and brand compliance guidelines, proprietary ViewSonic sub-brand names including ColorPro must feature the registered trademark symbol (®) on their first appearance in an asset to protect corporate intellectual property rights across public marketing channels.",
+    "rule_source": "LEGAL-TM",
+    "fix": "Add the registered trademark symbol on first mention: 'ColorPro®'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     22
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "LEGAL-TM",
+    "problem": "The registered trademark symbol is missing on the first mention of the proprietary ColorPro brand name in the email preheader and creator ad copy.",
+    "block_id": "B03",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Classroom education copy mismatches Work asset label",
+    "quote": "Smarter classrooms start here",
+    "related_quote": "Work",
+    "description": "The email asset is labeled under the 'Work' corporate segment, but the headline explicitly targets an education classroom audience by declaring 'Smarter classrooms start here'.",
+    "explanation": "Under AUD-SCOPE, messaging must align with the intended segment label and audience channel. Positioning K-12 classroom solutions under a corporate enterprise 'Work' label creates confusion across distribution channels and misdirects targeted buyer personas.",
+    "rule_source": "AUD-SCOPE",
+    "fix": "Revise the headline to target corporate meeting spaces, or reassign this email asset to the Education campaign segment.",
+    "severity": "MAJOR",
+    "source_ids": [
+     24,
+     26
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "AUD-SCOPE",
+    "problem": "The email asset is labeled under the 'Work' corporate segment, but the headline explicitly targets an education classroom audience by declaring 'Smarter classrooms start here'.",
+    "block_id": "B04",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Specific shipment date risks asset obsolescence and seasonal clash",
+    "quote": "ViewBoard ships December 5.",
+    "related_quote": "",
+    "description": "The email body includes a fixed calendar date ('December 5') for product shipment, which risks making the asset immediately obsolete and conflicts with non-winter campaign distribution.",
+    "explanation": "Under TIME-STALE, incorporating hard calendar dates into marketing copy creates immediate obsolescence once the date passes and prevents the asset from being repurposed in nurture or evergreen workflows. Availability should use seasonal phrasing unless validated as a one-time launch send.",
+    "rule_source": "TIME-STALE",
+    "fix": "Replace the hard date with relative phrasing such as 'Shipping this winter' or confirm that this email is strictly a one-time send.",
+    "severity": "MINOR",
+    "source_ids": [
+     25,
+     29
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "TIME-STALE",
+    "problem": "The email body includes a fixed calendar date ('December 5') for product shipment, which risks making the asset immediately obsolete and conflicts with non-winter campaign distribution.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Subject line call to action mismatches body demo request",
+    "quote": "Meet the new ViewBoard from Viewsonic",
+    "related_quote": "Send us an e-mail to book a demo.",
+    "description": "The subject line invites the reader to 'Meet the new ViewBoard', but the primary body call to action directs the recipient to send an email to book a product demonstration.",
+    "explanation": "Under PROC-CONSIST, an email subject line and its body call to action must present an aligned customer journey. A broad informational invitation ('Meet...') conflicting with a high-friction sales action ('Send us an e-mail to book a demo') reduces conversion rates.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Align the subject line with the call to action, such as 'Book a demo of the new ViewBoard' or 'Experience the new ViewBoard'.",
+    "severity": "MINOR",
+    "source_ids": [
+     28
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The subject line invites the reader to 'Meet the new ViewBoard', but the primary body call to action directs the recipient to send an email to book a product demonstration.",
+    "block_id": "B02",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Creator ColorPro ad placed under Play gaming segment",
+    "quote": "ColorPro smart displays for creators.",
+    "related_quote": "Play",
+    "description": "The ad asset is labeled under the 'Play' gaming segment, but the copy explicitly targets creative professionals using the ColorPro product line ('ColorPro smart displays for creators').",
+    "explanation": "Under AUD-SCOPE and TONE-VERTICAL, content engineered for creative professionals must not run under consumer gaming ('Play') placements, as campaign audience targeting and buyer personas are completely distinct between gaming enthusiasts and professional digital artists.",
+    "rule_source": "AUD-SCOPE",
+    "fix": "Retarget this ad asset to creator audiences or replace the copy with gaming messaging tailored to the Play audience.",
+    "severity": "MAJOR",
+    "source_ids": [
+     32
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "AUD-SCOPE",
+    "problem": "The ad asset is labeled under the 'Play' gaming segment, but the copy explicitly targets creative professionals using the ColorPro product line ('ColorPro smart displays for creators').",
+    "block_id": "B09",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Banner call to action conflicts with headline user intent",
+    "quote": "Book a free demo",
+    "related_quote": "Sign in to myviewboard today",
+    "description": "The banner headline prompts registered users to 'Sign in to myviewboard today', while the call to action button directs visitors to 'Book a free demo', creating contradictory user flows.",
+    "explanation": "Under PROC-CONSIST and ACC-CONTRA, a banner headline and call to action button must drive toward a unified conversion objective. Directing existing users to sign in while asking new prospects to book a demo within the same small banner confuses visitors and depresses click-through rates.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Align the call to action button with the headline action, changing it to 'Sign In' or changing the headline to 'Discover myViewBoard today'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     33
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The banner headline prompts registered users to 'Sign in to myviewboard today', while the call to action button directs visitors to 'Book a free demo', creating contradictory user flows.",
+    "block_id": "B11",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Hard calendar date risks going stale in nurture email",
+    "quote": "ViewBoard ships December 5.",
+    "related_quote": "",
+    "description": "The email copy includes a specific shipping date ('December 5'). If this email is deployed as part of an evergreen nurture stream or automated sequence rather than an immediate one-time send, this date will quickly become stale and confuse recipients.",
+    "explanation": "The Format Checklist specifies 'No hard dates in evergreen/nurture content' (source: dvLED V1 Feedback). Specific dates in nurture tracks will inevitably pass, causing customer confusion, support inquiries, and making the communication appear outdated or neglected.",
+    "rule_source": "No hard dates in evergreen/nurture content",
+    "fix": "Confirm whether this email is strictly a one-time product launch send; if used in nurture or evergreen workflows, remove the specific date and rewrite as 'ViewBoard is shipping soon' or 'ViewBoard is now available'.",
+    "severity": "MAJOR",
+    "origin": "W3 rules/images",
+    "image": true,
+    "source": "llm",
+    "lens": "page",
+    "category": "No hard dates in evergreen/nurture content",
+    "problem": "The email copy includes a specific shipping date ('December 5'). If this email is deployed as part of an evergreen nurture stream or automated sequence rather than an immediate one-time send, this date will quickly become stale and confuse recipients.",
+    "block_id": "B05",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   }
+  ],
+  "handoffs": {
+   "sentences": 14,
+   "atoms": 6,
+   "candidates": 37,
+   "final_cards": 19,
+   "dropped_by_editor": [],
+   "defects_left": {
+    "w1": [
+     "S07 card 1 ('Improper brand capitalization of ViewSon'): description is 101 characters, minimum 120"
+    ],
+    "w2": [],
+    "w3": [],
+    "editor": []
+   },
+   "failed_draft_or_citation_check": 0
+  },
+  "images": [],
+  "rules": [
+   {
+    "rule": "Google Ads headline length",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Google Ads headlines must be 30 characters or fewer including spaces.",
+    "what_the_page_actually_does": "Headline 1 contains 54 characters ('The fastest ColorPro creator monitor you can buy today'), exceeding the 30-character maximum limit.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Google Ads description length",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Google Ads descriptions must be 90 characters or fewer including spaces.",
+    "what_the_page_actually_does": "Description contains 68 characters ('ColorPro smart displays for creators. Order the ColorPro VP2786 now.'), which is within the 90-character limit.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Email preview line required",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Every email asset must include a dedicated preview or preheader line.",
+    "what_the_page_actually_does": "The email draft includes an explicit preheader field labelled '[B03|label|Preheader] Work, game and create on the move with a ColorPro monitor'.",
+    "verdict": "pass"
+   },
+   {
+    "rule": "No emojis in text-based emails",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Text-based email copy must not contain emoji characters.",
+    "what_the_page_actually_does": "The email copy contains standard plain text with no emojis present.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Registered trademark symbol placement",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Insert the registered trademark symbol (®) after ViewSonic, ViewBoard, and other registered brand names on first mention.",
+    "what_the_page_actually_does": "ViewBoard and ViewSonic appear on first mention without the registered trademark symbol (®).",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Bullet formatting style",
+    "applies_to_this_channel": false,
+    "what_the_rule_literally_requires": "Sell sheet feature lists must format bullets with a bold bullet heading followed immediately by a colon, not a dash.",
+    "what_the_page_actually_does": "No sell sheets or bulleted feature lists are present in this draft.",
+    "verdict": "not applicable"
+   },
+   {
+    "rule": "No hard dates in evergreen/nurture content",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Avoid specific session, launch, or deadline dates in evergreen or nurture content that will become stale after the date passes.",
+    "what_the_page_actually_does": "Email body copy states 'ViewBoard ships December 5.' This hard calendar date requires confirmation whether the asset is a one-time launch send or evergreen/nurture content.",
+    "verdict": "differs from the rule as written: confirm"
+   },
+   {
+    "rule": "On-image headline present for social/display assets",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Every image-based social post or display ad must include an on-image headline field filled in prior to submission.",
+    "what_the_page_actually_does": "The social post asset includes body copy and hashtags, but completely omits an on-image headline field.",
+    "verdict": "breach"
+   },
+   {
+    "rule": "Google Ads / LinkedIn Ads character limits checked per headline option",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Every headline option in an ad batch must be evaluated individually against platform character constraints.",
+    "what_the_page_actually_does": "Headline 1 was individually evaluated and flagged at 54 characters against the 30-character platform limit.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Subject line length appropriate for preview pane",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Email subject lines must fit comfortably within standard desktop and mobile preview panes without truncation.",
+    "what_the_page_actually_does": "The subject line 'Meet the new ViewBoard from Viewsonic' is 38 characters long, well within standard email preview pane thresholds.",
+    "verdict": "pass"
+   }
+  ]
+ }
+]

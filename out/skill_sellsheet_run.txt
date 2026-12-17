@@ -1,0 +1,131 @@
+
+===== sellsheet | gemini-3.1-pro-preview | r1 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 21, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 2}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Thir
+  Pattern    [LIKELY] [AUD-SCOPE] "boardrooms, lobbies, and command c" : The copy explicitly targets enterprise environments and use-cases, but the main hero image features students and a teach
+  Pattern    [LIKELY] [ACC-CONTRA] "clearly visible from anywhere." : Creates an internal self-contradiction by using a hyperbolic superlative that conflicts with actual technical specs.
+  Pattern    [LIKELY] [ACC-MECH] "Front, hot-swappable modules can b" : If the dvLED must be turned off for module replacement, 'hot-swappable' is a mechanically inaccurate verb that risks use
+  Pattern    [LIKELY] [ACC-SPECS] "FHD and 2K resolutions," : The technical spec is imprecise and potentially redundant, which could confuse integrators looking for exact pixel dimen
+  Pattern    [LIKELY] [ACC-LINEUP] "With 600 nits of brightness and 17" : If brightness or viewing angle varies depending on the size (108" to 163") or resolution SKU, stating it flatly as a ser
+  Pattern    [LIKELY] [ACC-LINEUP] "Every unit ships ready to mount, w" : If any SKU in this series requires the wall bracket to be purchased separately as an accessory, this lineup-wide claim i
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "without the cost or complexity of " : ViewSonic actively sells LCD video walls. Highlighting their 'cost or complexity' inadvertently disparages another curre
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "eliminating the need for external " : ViewSonic sells modular multi-cabinet dvLED walls. Describing them as a negative 'complex' alternative undermines that p
+  Pattern    [LIKELY] [STYLE-FILLER] "EASY ON BUDGET, EASY ON IT TEAMS" : The code facts indicate the word 'easy' is used 4 times in this short document. Repeating the same generic adjective mak
+  Pattern    [LIKELY] [STYLE-FILLER] "delivers crisp visuals." : The code facts show 'crisp' is used 2 times in this draft. Reusing specific descriptive adjectives repeatedly is a hallm
+  Pattern    [LIKELY] [STYLE-AI] "minimal disruption, while full-fro" : This sentence relies on the 'X, while Y' structure, which is a highly common AI-generated copy habit that creates a mech
+  Pattern    [LIKELY] [STYLE-AI] "easy and secure, while HDMI CEC ad" : This is the second use of the 'X, while Y' structure in the text. Repeating this exact transitional pattern makes the ca
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : The URL includes the '/ap' extension, which points specifically to the Asia-Pacific regional website. If this sell sheet
+  Pattern    [LIKELY] [PROC-CONSIST] "daily management is streamlined, r" : The acronym 'TCO' (Total Cost of Ownership) is used here without being spelled out upon its first appearance in the copy
+  Pattern    [LIKELY] [FMT-MISSING] "Available in 108" to 163" sizes wi" : The text broadly mentions the available sizes and resolutions, but a formal model list or SKU table—a required structura
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : There is a missing comma after the introductory phrase 'For more information'.
+  Pattern    [LIKELY] [STYLE-FILLER] "Big Impact. Bigger Value." : Generic marketing filler that carries no concrete claim or product information.
+  Pattern    [LIKELY] [ACC-CLAIMS] "making branding content and presen" : 'From anywhere' is an absolute claim that overstates the 170-degree viewing angle limitation.
+  Pattern    [LIKELY] [STYLE-FILLER] "BUILT FOR MODERN WORKSPACES" : Vague, corporate filler phrase that conveys no concrete information.
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "A simplified OS keeps daily use ea" : Claiming that having an onboard OS makes the device 'secure' contradicts the core messaging of ViewSonic's OS-Free line 
+
+===== sellsheet | gemini-3.1-pro-preview | r2 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 16, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 3}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Thir
+  Pattern    [LIKELY] [AUD-SCOPE] "ACCESSIBLE dvLED SOLUTION FOR YOUR" : The main hero image at the top shows children sitting in a home living room, which is a consumer residential use-case th
+  Pattern    [LIKELY] [ACC-CONTRA] "making branding content and presen" : The copy contradicts itself by promising absolute visibility in one section and a specific mathematical limitation in an
+  Pattern    [LIKELY] [ACC-SPECS] "Available in 108" to 163" sizes wi" : Buyers need to know the specific resolution of the exact size they intend to purchase. Presenting them as a pooled list 
+  Pattern    [LIKELY] [ACC-LINEUP] "Every unit ships ready to mount, w" : Because the LDE series scales up to 163", it is highly likely that larger sizes require custom or heavier-duty mounting 
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "without the cost or complexity of " : ViewSonic currently sells LCD video walls. By framing traditional video walls as a negative 'before' state to avoid, the
+  Pattern    [LIKELY] [STYLE-AI] "keeps daily use easy and secure" : Repeated use of the same simple adjective makes the copy feel repetitive and machine-generated rather than crafted.
+  Pattern    [LIKELY] [STYLE-AI] "enables faster installation with m" : The rhythm is choppy and reads more like an AI template than natural human phrasing.
+  Pattern    [LIKELY] [STYLE-AI] "Once exclusive to flagship venues," : Creates a slightly illogical claim that a human editor would flag as not how we'd say it.
+  Pattern    [LIKELY] [STYLE-AI] "keeps daily use easy and secure, w" : Relying on the same predictable transition multiple times makes the copy sound distinctly machine-generated.
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : The URL points to a specific regional market (Asia Pacific). If this sell sheet is intended for Global or North American
+  Pattern    [LIKELY] [PROC-CONSIST] "reducing IT tickets and TCO." : The acronym TCO (Total Cost of Ownership) is not spelled out on its first use, which can assume too much knowledge from 
+  Pattern    [LIKELY] [FMT-MISSING] "Available in 108" to 163" sizes" : A structural element expected for a sell sheet (the model list/SKUs) is completely absent from the draft.
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : There is a missing comma after the introductory phrase 'For more information'.
+  Pattern    [LIKELY] [ACC-CLAIMS] "clearly visible from anywhere." : Claiming it is visible 'from anywhere' is an absolute overclaim, particularly since B15 states a 170° viewing angle (whi
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "eliminating the need for external " : ViewSonic sells modular multi-cabinet dvLED walls. Calling them 'complex' unnecessarily disparages another active ViewSo
+
+===== sellsheet | gemini-3.1-pro-preview | r3 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 17, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 3}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Thir
+  Pattern    [LIKELY] [AUD-SCOPE] "Bring high-end Chip-on-Board (COB)" : The top hero image shows the display mounted in what appears to be a residential living room (complete with a sofa, coff
+  Pattern    [LIKELY] [ACC-CONTRA] "A bezel-free canvas with a 99% scr" : The copy claims the display is a "bezel-free canvas", but the close-up image next to the "BUILT FOR MODERN WORKSPACES" s
+  Pattern    [LIKELY] [ACC-CLAIMS] "clearly visible from anywhere." : "From anywhere" is an absolute claim that contradicts physical reality, specifically the 170° viewing angle limitation s
+  Pattern    [LIKELY] [ACC-SPECS] "Available in 108" to 163" sizes" : Saying "108 to 163 sizes" implies a continuous sliding scale of available custom sizes (like 110", 120", etc.). All-in-O
+  Pattern    [LIKELY] [ACC-LINEUP] "Available in 108" to 163" sizes wi" : Grouping "FHD and 2K" across the whole size range leaves it ambiguous for the buyer. It implies every size might be conf
+  Pattern    [LIKELY] [ACC-MECH] "Front, hot-swappable modules can b" : "Hot-swappable" specifically means the module can be removed and inserted while the display is fully powered on and runn
+  Pattern    [LIKELY] [ACC-LINEUP] "Every unit ships ready to mount, w" : Stating that "Every unit" includes a wall bracket may be inaccurate if ViewSonic sells specific SKUs in this series that
+  Pattern    [LIKELY] [STYLE-AI] "keeps daily use easy and secure" : Heavy reliance on a small handful of repeated adjectives makes the copy read as generic or machine-generated.
+  Pattern    [LIKELY] [STYLE-AI] "minimal disruption, while full-fro" : Relying on '..., while...' on repeat is a classic AI-patterned habit that creates a quick, choppy rhythm rather than a n
+  Pattern    [LIKELY] [TONE-NEGFRAME] "No extra parts to source before in" : ViewSonic house style prefers positive, solution-oriented framing rather than pointing out a negative or a problem.
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : The '/ap' suffix directs users to the Asia Pacific regional site. If this sell sheet is intended for a global or North A
+  Pattern    [LIKELY] [PROC-CONSIST] "daily management is streamlined, r" : The acronym 'TCO' is used here without ever being spelled out as 'total cost of ownership' earlier in the document.
+  Pattern    [LIKELY] [FMT-MISSING] "Available in 108" to 163" sizes wi" : This is a sell sheet, but it only lists general display sizes. It is missing a formal model list or spec table detailing
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : The sentence is missing a comma after the introductory prepositional phrase.
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "Bring high-end Chip-on-Board (COB)" : ViewSonic actively sells traditional LCD video walls. Framing them as inherently costly and complex disparages the compa
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "Display, power supply, control sys" : ViewSonic actively sells modular multi-cabinet dvLED walls. Calling them 'complex' disparages another active product lin
+
+===== sellsheet | gemini-2.5-pro | r1 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 20, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 3}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Thir
+  Pattern    [LIKELY] [AUD-SCOPE] "ACCESSIBLE dvLED SOLUTION FOR YOUR" : The hero image at the top of the sell sheet displays three young students/children on the screen, presenting an educatio
+  Pattern    [LIKELY] [ACC-SPECS] "with FHD and 2K resolutions," : Stating 'FHD and 2K resolutions' is technically ambiguous to commercial AV buyers. It suggests different SKUs offer dist
+  Pattern    [LIKELY] [ACC-MECH] "built into a single pre-configured" : Calling the entire display a 'single pre-configured unit' misstates the physical delivery mechanism and may lead facilit
+  Pattern    [LIKELY] [ACC-MECH] "Front, hot-swappable modules can b" : Many dvLED systems require the display or cabinet to be set to standby or powered off before magnetic module extraction 
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "eliminating the need for external " : Disparages ViewSonic's own multi-cabinet dvLED products by framing them as cumbersome and complex.
+  Pattern    [LIKELY] [STYLE-AI] "EASY ON BUDGET, EASY ON IT TEAMS" : Code counted the marketing adjective 'easy' 4 times across this short sell sheet (in B16, B17, and twice in this single 
+  Pattern    [LIKELY] [STYLE-AI] "The now-accessible COB technology " : 'The now-accessible COB technology' is an awkward, machine-like opener that disrupts the natural reading flow.
+  Pattern    [LIKELY] [STYLE-FILLER] "Big Impact. Bigger Value." : This subhead contains purely generic filler that could apply to any product and offers no concrete information about the
+  Pattern    [LIKELY] [TONE-NEGFRAME] "No extra parts to source before in" : The section leads with a negative hassle/procurement problem rather than positively stating that all mounting accessorie
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : Using a regional Asia-Pacific URL (/ap) directs prospects to the wrong regional site if the collateral is intended for t
+  Pattern    [LIKELY] [FMT-MISSING] "Available in 108" to 163" sizes wi" : The copy mentions the size range and resolutions across the lineup but fails to list the individual model SKUs (e.g., sp
+  Pattern    [LIKELY] [PROC-CONSIST] "daily management is streamlined, r" : The acronym 'TCO' is introduced abruptly at the end of the sell sheet without spelling out 'total cost of ownership (TCO
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : Missing comma after the introductory phrase 'For more information'.
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "without the cost or complexity of " : Copy disparages traditional video walls, directly running down ViewSonic's own LCD video wall and modular dvLED lines.
+  Pattern    [LIKELY] [ACC-CLAIMS] "faster installation with minimal d" : Comparative claim ('faster installation') lacks a defined baseline or test verification.
+  Pattern    [LIKELY] [STYLE-AI] "full-front access keeps long-term " : Hyperbolic wording ('effortless') overpromises maintenance outcomes and sounds unnatural.
+  Pattern    [LIKELY] [ACC-CLAIMS] "making branding content and presen" : Absolute overclaim ('visible from anywhere') is physically inaccurate given specified 170-degree viewing angle.
+  Pattern    [LIKELY] [ACC-CLAIMS] "A simplified OS keeps daily use ea" : Promising security for an onboard OS without citing certifications makes an unsubstantiated security claim and clashes w
+  Pattern    [LIKELY] [ACC-CLAIMS] "reducing IT tickets and TCO." : Definitive claim of 'reducing IT tickets and TCO' requires audit evidence or verified business case study.
+
+===== sellsheet | gemini-2.5-pro | r2 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 18, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 4}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Disc
+  Pattern    [LIKELY] [AUD-SCOPE] "ACCESSIBLE dvLED SOLUTION FOR YOUR" : The hero image at the top of the sell sheet displays school students in a classroom setting (education vertical), which 
+  Pattern    [LIKELY] [ACC-CLAIMS] "clearly visible from anywhere." : Stating that visuals are visible 'from anywhere' is an unprovable absolute claim that also contradicts the 170° viewing 
+  Pattern    [LIKELY] [ACC-SPECS] "with FHD and 2K resolutions," : Listing 'FHD and 2K resolutions' implies FHD (1080p) and 2K are distinct tiers in the lineup, whereas in standard displa
+  Pattern    [LIKELY] [ACC-MECH] "Front, hot-swappable modules can b" : dvLED cabinet modules are front-serviceable and front-replaceable using specialized vacuum removal tools, but calling th
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "without the cost or complexity of " : Negative framing of 'traditional video walls' undercuts ViewSonic's own LCD and modular video wall catalog.
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "eliminating the need for external " : Framing multi-cabinet configurations and external control boxes as inherently complex disparages ViewSonic's modular dvL
+  Pattern    [LIKELY] [STYLE-AI] "EASY ON BUDGET, EASY ON IT TEAMS" : Code facts counted 'easy' 4 times in this short asset, including twice in this single headline immediately after using i
+  Pattern    [LIKELY] [STYLE-FILLER] "delivers bright, high-contrast vis" : This line is cuttable filler; B13 provides the actual concrete specs (600 nits brightness, 170° viewing angle, 99% scree
+  Pattern    [LIKELY] [STYLE-AI] "keeps daily use easy and secure, w" : This mirrors the exact syntactic habit seen in B05 ('...faster installation with minimal disruption, while full-front ac
+  Pattern    [LIKELY] [TONE-NEGFRAME] "No extra parts to source before in" : House style prefers positive, solution-first framing rather than opening on the pain point of missing components.
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : Regional URL mismatch for general enterprise collateral.
+  Pattern    [LIKELY] [PROC-CONSIST] "daily management is streamlined, r" : The acronym 'TCO' is introduced without spelling out 'Total Cost of Ownership'.
+  Pattern    [LIKELY] [OTHER] "EASY ON BUDGET, EASY ON IT TEAMS" : 'EASY ON BUDGET' is grammatically incomplete.
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : Missing punctuation after introductory dependent phrase.
+  Pattern    [LIKELY] [STYLE-FILLER] "full-front access keeps long-term " : 'Effortless' is an overpromising absolute marketing filler term that obscures the technical feature (front-accessible ma
+  Pattern    [LIKELY] [ACC-CLAIMS] "A simplified OS keeps daily use ea" : 'Secure' is an unsupported security claim with no specified hardening, certification, or architecture details.
+  Pattern    [LIKELY] [ACC-CLAIMS] "reducing IT tickets and TCO." : Stating specific operational cost outcomes ('reducing IT tickets and TCO') without verified case study data or a support
+
+===== sellsheet | gemini-2.5-pro | r3 | identified: Enterprise / dvLED / ['Sell Sheet'] | precedent candidates 3 | {'verify_citations': [], 'verify_draft_claims_run': 21, 'verify_draft_claims_fail': 0, 'dropped_after_verification': 0, 'merged_or_invalid_in_triage': 5}
+  Format     [CONFIRMED] [CONSISTENCY-CASING] "All-in-one" : Same term written with different capitalisation: All-in-One / All-in-one
+  Format     [CONFIRMED] [LEGAL-DISCLAIMER] "" : No legal disclaimer in this asset. Applicable variant: "Sell Sheet — with integration-partner trademark reference". Thir
+  Pattern    [LIKELY] [AUD-SCOPE] "ACCESSIBLE dvLED SOLUTION FOR YOUR" : The hero image at the top displays K-12 students/school children on the screen, creating an audience and vertical mismat
+  Pattern    [LIKELY] [ACC-SPECS] "Available in 108" to 163" sizes wi" : FHD (1920x1080) is technically a 2K resolution class. Stating 'FHD and 2K resolutions' implies two separate resolution t
+  Pattern    [LIKELY] [ACC-CLAIMS] "making branding content and presen" : 'Visible from anywhere' is an unprovable physical absolute that contradicts real-world viewing conditions and the displa
+  Pattern    [LIKELY] [ACC-CONTRA] "A bezel-free canvas with a 99% scr" : Describing the display as 'bezel-free' directly contradicts the '99% screen-to-body ratio' specification in the same sen
+  Pattern    [LIKELY] [ACC-MECH] "Front, hot-swappable modules can b" : 'Hot-swappable' denotes replacing electronic modules while the entire display is energized and operating. Most dvLED pan
+  Pattern    [LIKELY] [ACC-CLAIMS] "daily management is streamlined, r" : Asserting that the product reduces IT tickets and TCO makes a measurable performance claim without verified testing data
+  Pattern    [LIKELY] [ACC-LINEUP] "allows fixed wall mounting or mobi" : The copy implies mobile trolleys are supported across all sizes up to 163". In practice, mobile trolleys are generally e
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "without the cost or complexity of " : Framing traditional video walls as carrying unwanted 'cost or complexity' disparages ViewSonic's own LCD video wall and 
+  Pattern    [LIKELY] [BRAND-SELFDEPRECATE] "eliminating the need for external " : Labeling multi-cabinet setups as 'complex' and highlighting the elimination of external control boxes negatively frames 
+  Pattern    [LIKELY] [STYLE-AI] "EASY ON BUDGET, EASY ON IT TEAMS" : The adjective 'easy' is used 4 times across adjacent blocks (B16, B17, and twice in B18), creating repetitive, machine-l
+  Pattern    [LIKELY] [STYLE-AI] "daily management is streamlined, r" : The adjective 'streamlined' appears 2 times in code facts, used in two distinct senses: physical design form-factor in B
+  Pattern    [LIKELY] [STYLE-FILLER] "The now-accessible COB technology " : This block contains purely generic claims that duplicate the concrete specifications (600 nits, 170° viewing angle) prov
+  Pattern    [LIKELY] [TONE-NEGFRAME] "No extra parts to source before in" : The sentence leads with negative friction framing ('No extra parts to source') instead of highlighting the complete, all
+  Pattern    [LIKELY] [AUD-SCOPE] "www.viewsonic.com/ap" : Regional URL directs traffic to the Asia-Pacific regional website.
+  Pattern    [LIKELY] [PROC-CONSIST] "daily management is streamlined, r" : The acronym 'TCO' is introduced without spelling out 'total cost of ownership'.
+  Pattern    [LIKELY] [FMT-MISSING] "Available in 108" to 163" sizes wi" : The sell sheet mentions screen size ranges and resolutions but omits the actual model numbers/SKUs.
+  Pattern    [LIKELY] [OTHER] "For more information contact your " : Missing comma after introductory phrase 'For more information'.
+  Pattern    [LIKELY] [STYLE-FILLER] "full-front access keeps long-term " : 'Effortless' is an unverified absolute claim and vague marketing filler.
+  Pattern    [LIKELY] [STYLE-FILLER] "Once exclusive to flagship venues" : 'Once exclusive to flagship venues' is generic marketing filler that adds no technical specification or actionable infor
+  Pattern    [LIKELY] [ACC-CLAIMS] "A simplified OS keeps daily use ea" : Claiming the simplified OS is 'secure' makes an unsubstantiated security claim and clashes with ViewSonic's OS-Free mess

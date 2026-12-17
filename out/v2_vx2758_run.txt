@@ -1,0 +1,52 @@
+
+===== vx2758 | gemini-2.5-pro | r1 | sentences 10 atoms 4 -> candidates 12 -> final 7 | editor dropped 2 | defects left 0 | failed checks 0
+  [CONF|code|TERMINOLOGY] Avoid — risk of brand confusion with competitor 'SMART', and miscategorizin || "smart displays"
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewBoard' at position 27 — symbol  || "ViewBoard"
+  [CONF|code|FORMAT] On-image headline present for social/display assets: No match for any of: [ || ""
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewSonic' at position 96 — symbol  || "ViewSonic"
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Email — standard".  || ""
+  [LIKE|MAJOR|ACC-CONTRA] Preheader promotes ColorPro in ViewBoard email || "Preheader: Work, game and create on the move "
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified superlative claim of world's best interactive display || "The ViewBoard IFP6552 is the world's best int"
+  [LIKE|MAJOR|ACC-CLAIMS] Direct competitor comparison naming Samsung without verification || "Faster than Samsung."
+  [LIKE|MINOR|OTHER] Informal double exclamation point in social copy || "The VX2758 from Viewsonic has a 1 ms response"
+  [LIKE|MAJOR|TONE-VERTICAL] ColorPro creator copy placed in Play gaming ad || "The fastest ColorPro creator monitor you can "
+  [LIKE|MAJOR|FMT-MISSING] Call to action lacks email destination or booking link || "Send us an e-mail to book a demo."
+  [LIKE|MAJOR|AUD-SCOPE] Classroom messaging used in corporate Work email || "Smarter classrooms start here"
+  DROPPED #2: asserts a product fact with no basis | The candidate assumes ColorPro displays are exclusively non-portable desktop units, but Vi
+  DROPPED #5: already checked by code | The term was already checked by code under the rule: 'Avoid — risk of brand confusion with
+  IMAGES: 
+  RULE BREACHES: []
+
+===== vx2758 | gemini-2.5-pro | r2 | sentences 9 atoms 4 -> candidates 11 -> final 6 | editor dropped 2 | defects left 0 | failed checks 0
+  [CONF|code|TERMINOLOGY] Avoid — risk of brand confusion with competitor 'SMART', and miscategorizin || "smart displays"
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewBoard' at position 27 — symbol  || "ViewBoard"
+  [CONF|code|FORMAT] On-image headline present for social/display assets: No match for any of: [ || ""
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewSonic' at position 96 — symbol  || "ViewSonic"
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Email — standard".  || ""
+  [LIKE|MAJOR|ACC-CONTRA] Preheader promotes ColorPro instead of ViewBoard || "Work, game and create on the move with a Colo"
+  [LIKE|MAJOR|ACC-CLAIMS] Unsubstantiated superlative claim for ViewBoard IFP6552 || "The ViewBoard IFP6552 is the world's best int"
+  [LIKE|MAJOR|ACC-SPECS] Gaming response time omits testing standard || "1 ms response time"
+  [LIKE|MAJOR|ACC-CLAIMS] Direct comparison names Samsung without substantiation || "Faster than Samsung."
+  [LIKE|MINOR|OTHER] Double exclamation mark in VX2758 social copy || "The VX2758 from Viewsonic has a 1 ms response"
+  [LIKE|MAJOR|TONE-VERTICAL] ColorPro creator copy placed in Play gaming asset || "The fastest ColorPro creator monitor you can "
+  DROPPED #5: already checked by code | The risk of brand confusion with competitor SMART and miscategorizing ViewSonic displays a
+  DROPPED #11: the draft itself contradicts this finding | Asset 1 is explicitly designated as Work, Email in the draft header, directly contradictin
+  IMAGES: 
+  RULE BREACHES: ['On-image headline present for social/display assets']
+
+===== vx2758 | gemini-2.5-pro | r3 | sentences 10 atoms 4 -> candidates 12 -> final 7 | editor dropped 1 | defects left 0 | failed checks 0
+  [CONF|code|TERMINOLOGY] Avoid — risk of brand confusion with competitor 'SMART', and miscategorizin || "smart displays"
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewBoard' at position 27 — symbol  || "ViewBoard"
+  [CONF|code|FORMAT] On-image headline present for social/display assets: No match for any of: [ || ""
+  [CONF|code|FORMAT] Registered trademark symbol placement: 'ViewSonic' at position 96 — symbol  || "ViewSonic"
+  [CONF|code|LEGAL-DISCLAIMER] No legal disclaimer in this asset. Applicable variant: "Email — standard".  || ""
+  [LIKE|MAJOR|ACC-CONTRA] Preheader advertises ColorPro monitor in ViewBoard email || "Work, game and create on the move with a Colo"
+  [LIKE|MINOR|TONE-VERTICAL] ColorPro creator display promoted for gaming || "game and create on the move with a ColorPro m"
+  [LIKE|MAJOR|ACC-CLAIMS] Unsubstantiated world's best superlative for ViewBoard || "The ViewBoard IFP6552 is the world's best int"
+  [LIKE|MAJOR|ACC-SPECS] Unspecified response time measurement standard on VX2758 || "1 ms response time"
+  [LIKE|MAJOR|ACC-CLAIMS] Direct competitor Samsung named in unverified speed claim || "Faster than Samsung."
+  [LIKE|MINOR|OTHER] Double exclamation mark punctuation error in social copy || "The VX2758 from Viewsonic has a 1 ms response"
+  [LIKE|MAJOR|FMT-MISSING] Missing destination address or link for demo booking CTA || "Send us an e-mail to book a demo."
+  DROPPED #12: the draft itself contradicts this finding | The email asset header is explicitly designated as 'Work, Email' in the draft, not as part
+  IMAGES: 
+  RULE BREACHES: ['On-image headline present for social/display assets']

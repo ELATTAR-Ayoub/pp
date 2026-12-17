@@ -1,0 +1,428 @@
+[
+ {
+  "doc": "gen_b",
+  "model": "gemini-2.5-pro",
+  "run": "r1",
+  "findings": [
+   {
+    "title": "Conflicting lumen specifications for LSC801WU projector",
+    "quote": "With 6,500 lumens, images stay vivid even with the lights on.",
+    "related_quote": "the ViewSonic® LSC801WU delivers 8,000 lumens",
+    "description": "The email body copy claims the LSC801WU delivers 8,000 lumens, but two sentences later states that images stay vivid with 6,500 lumens, creating an internal contradiction.",
+    "explanation": "Violates ACC-CONTRA and ACC-SPECS. Stating two different lumen ratings for the same product line in adjacent sentences confuses higher education AV evaluators and damages technical credibility.",
+    "rule_source": "ACC-CONTRA",
+    "fix": "Verify the correct brightness specification for the LSC801WU and align the copy to a single uniform rating (e.g., 8,000 lumens throughout).",
+    "severity": "MAJOR",
+    "source_ids": [
+     1,
+     12,
+     17
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CONTRA",
+    "problem": "The email body copy claims the LSC801WU delivers 8,000 lumens, but two sentences later states that images stay vivid with 6,500 lumens, creating an internal contradiction.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Dangling modifier illogically attaches cinema history to faculty",
+    "quote": "Once reserved for cinemas, your faculty can now enjoy laser projection in any room.",
+    "related_quote": "",
+    "description": "The introductory modifier 'Once reserved for cinemas' syntactically attaches to 'your faculty' rather than the laser projection technology, creating a nonsensical grammatical reading.",
+    "explanation": "Violates STYLE-AI and ViewSonic editorial grammar standards. Attaching cinema heritage to faculty members produces unpolished, unedited copy that undermines professional brand authority.",
+    "rule_source": "STYLE-AI",
+    "fix": "Recast the sentence so the modifier directly attaches to the technology: 'Once reserved for cinemas, laser projection is now accessible to your faculty in lecture halls across campus.'",
+    "severity": "MINOR",
+    "source_ids": [
+     2
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "STYLE-AI",
+    "problem": "The introductory modifier 'Once reserved for cinemas' syntactically attaches to 'your faculty' rather than the laser projection technology, creating a nonsensical grammatical reading.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Universal room claim contradicts large lecture hall positioning",
+    "quote": "Once reserved for cinemas, your faculty can now enjoy laser projection in any room.",
+    "related_quote": "Designed for large lecture halls, the ViewSonic® LSC801WU delivers 8,000 lumens",
+    "description": "The copy promises laser projection 'in any room' despite explicitly defining the high-output 8,000-lumen projector as engineered specifically for large lecture halls.",
+    "explanation": "Violates ACC-CONTRA and ACC-SCOPE. High-brightness venue projectors cannot be deployed in standard small classrooms or meeting rooms due to throw ratio, glare, acoustic, and thermal limits.",
+    "rule_source": "ACC-SCOPE",
+    "fix": "Replace 'in any room' with 'across large lecture halls and auditoriums'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     3,
+     11
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-SCOPE",
+    "problem": "The copy promises laser projection 'in any room' despite explicitly defining the high-output 8,000-lumen projector as engineered specifically for large lecture halls.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unverified rapid installation claim and bundled ceiling mount",
+    "quote": "Install it in minutes with the included ceiling mount.",
+    "related_quote": "",
+    "description": "The copy asserts that facilities staff can install the unit 'in minutes' and that a ceiling mount is included in the box, neither of which is substantiated.",
+    "explanation": "Violates ACC-CLAIMS and ACC-SPECS. Large-venue installation projectors require structural mounting and optical alignment that cannot occur in minutes, and commercial mounts are rarely inbox items.",
+    "rule_source": "ACC-CLAIMS",
+    "fix": "Verify whether the ceiling mount is bundled or sold separately, and replace 'in minutes' with verified installation language such as 'Streamline setup with compatible mounting hardware'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     4,
+     7,
+     8,
+     19
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-CLAIMS",
+    "problem": "The copy asserts that facilities staff can install the unit 'in minutes' and that a ceiling mount is included in the box, neither of which is substantiated.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Incorrect mechanism attributing lecture capture to laser projector",
+    "quote": "Lecture capture, simplified.",
+    "related_quote": "Meet the ViewSonic® LSC series team at booth 214 and see hybrid teaching in action.",
+    "description": "The social post copy attributes 'Lecture capture' functionality directly to the LSC laser projector series, confusing display hardware with video recording and ingest appliances.",
+    "explanation": "Violates ACC-MECH. Laser projectors output video in physical venues; they do not capture, record, or process lecture streams. Promising simplified lecture capture misrepresents product architecture to AV buyers.",
+    "rule_source": "ACC-MECH",
+    "fix": "Change the headline to reflect display capabilities, such as 'Lecture hall projection, simplified.' or 'Engage every student across the lecture hall.'",
+    "severity": "MAJOR",
+    "source_ids": [
+     5,
+     9,
+     20
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-MECH",
+    "problem": "The social post copy attributes 'Lecture capture' functionality directly to the LSC laser projector series, confusing display hardware with video recording and ingest appliances.",
+    "block_id": "B09",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Audience vertical mismatch targeting K-12 in higher ed campaign",
+    "quote": "Brighter lessons for every K-12 classroom",
+    "related_quote": "Laser projection for higher ed",
+    "description": "The digital banner targets 'every K-12 classroom' even though the rest of the campaign and asset set are specifically built for higher education lecture halls.",
+    "explanation": "Violates AUD-SCOPE and TONE-VERTICAL. Directing K-12 messaging to higher education AV managers misallocates advertising spend and disconnects the campaign from university procurement requirements.",
+    "rule_source": "AUD-SCOPE",
+    "fix": "Align the banner headline to higher education: 'Laser brightness for every lecture hall' or 'Brighter visual experiences for modern lecture halls'.",
+    "severity": "MAJOR",
+    "source_ids": [
+     6,
+     13,
+     15,
+     21
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "AUD-SCOPE",
+    "problem": "The digital banner targets 'every K-12 classroom' even though the rest of the campaign and asset set are specifically built for higher education lecture halls.",
+    "block_id": "B11",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unexpanded procurement acronym TAA in commercial copy",
+    "quote": "Every model in the LSC series is TAA compliant.",
+    "related_quote": "",
+    "description": "The acronym TAA is introduced in the email body copy without being spelled out on first reference for university and commercial procurement readers.",
+    "explanation": "Violates ACC-SPECS. Compliance and procurement terms must be clearly identified on first reference so non-governmental higher education purchasing agents understand Trade Agreements Act eligibility.",
+    "rule_source": "ACC-SPECS",
+    "fix": "Expand the acronym on first use: 'Trade Agreements Act (TAA) compliant'.",
+    "severity": "MINOR",
+    "source_ids": [
+     10
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "ACC-SPECS",
+    "problem": "The acronym TAA is introduced in the email body copy without being spelled out on first reference for university and commercial procurement readers.",
+    "block_id": "B05",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Missing mandatory unsubscribe mechanism in email footer",
+    "quote": "© ViewSonic Corporation. All rights reserved. Corporate names and trademarks stated herein are the property of their respective companies. Specifications subject to change without notice.",
+    "related_quote": "",
+    "description": "The email footer completely omits an opt-out link or unsubscribe mechanism, violating regulatory commercial email standards.",
+    "explanation": "Violates FMT-MISSING and legal email marketing requirements. Commercial outbound emails must include clear opt-out language and an unsubscribe link to comply with CAN-SPAM regulations and ViewSonic policy.",
+    "rule_source": "FMT-MISSING",
+    "fix": "Add an unsubscribe line to the footer: 'To update your email preferences or unsubscribe from ViewSonic communications, click here.'",
+    "severity": "MAJOR",
+    "source_ids": [
+     14
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "FMT-MISSING",
+    "problem": "The email footer completely omits an opt-out link or unsubscribe mechanism, violating regulatory commercial email standards.",
+    "block_id": "B07",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Event booth reference lacks event name and dates",
+    "quote": "See the LSC series in person at booth 214",
+    "related_quote": "Meet the ViewSonic® LSC series team at booth 214 and see hybrid teaching in action.",
+    "description": "The copy directs recipients to 'booth 214' without naming the specific trade show, conference, or event dates, rendering the callout ambiguous and time-stale.",
+    "explanation": "Violates TIME-STALE. Unanchored booth references confuse recipients who attend multiple trade shows and become obsolete immediately after the unspecified event concludes without leaving a permanent conversion path.",
+    "rule_source": "TIME-STALE",
+    "fix": "Identify the conference name and dates (e.g., 'Visit ViewSonic at EDUCAUSE booth 214, Oct 24-27') or replace with a generic demo link.",
+    "severity": "MAJOR",
+    "source_ids": [
+     16
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "TIME-STALE",
+    "problem": "The copy directs recipients to 'booth 214' without naming the specific trade show, conference, or event dates, rendering the callout ambiguous and time-stale.",
+    "block_id": "B03",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "CTA action conflicts with preheader event invitation",
+    "quote": "Request a quote",
+    "related_quote": "See the LSC series in person at booth 214",
+    "description": "The preheader invites readers to visit booth 214 in person, but the main call-to-action button asks them to request a price quote, splitting the conversion goal.",
+    "explanation": "Violates PROC-CONSIST. An event-focused invitation email must drive readers toward a consistent conversion action rather than presenting competing funnel steps between trade show attendance and price quotation.",
+    "rule_source": "PROC-CONSIST",
+    "fix": "Align the CTA button with the booth visit objective, such as 'Book a Booth Meeting' or 'Schedule a Demo at Booth 214'.",
+    "severity": "MINOR",
+    "source_ids": [
+     18
+    ],
+    "source": "llm",
+    "lens": "final",
+    "category": "PROC-CONSIST",
+    "problem": "The preheader invites readers to visit booth 214 in person, but the main call-to-action button asks them to request a price quote, splitting the conversion goal.",
+    "block_id": "B06",
+    "image": false,
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unverified lineup-wide TAA compliance claim",
+    "quote": "Every model in the LSC series is TAA compliant.",
+    "related_quote": "",
+    "description": "The copy claims that 'Every model in the LSC series is TAA compliant' without verification or specification of individual model SKUs.",
+    "explanation": "Breaks ACC-LINEUP and ACC-CLAIMS. TAA compliance is strict and legally enforceable in government and public higher ed procurement; asserting it universally across an entire series risks legal non-compliance if specific SKUs are sourced elsewhere.",
+    "rule_source": "ACC-LINEUP",
+    "fix": "Verify TAA status for all LSC SKUs with the product team, or soften to 'Select models in the LSC series are TAA compliant.'",
+    "severity": "MAJOR",
+    "origin": "W1 S05",
+    "source": "llm",
+    "lens": "kept",
+    "category": "ACC-LINEUP",
+    "problem": "The copy claims that 'Every model in the LSC series is TAA compliant' without verification or specification of individual model SKUs.",
+    "block_id": "B05",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Lumen rating contradicts earlier spec in same paragraph",
+    "quote": "With 6,500 lumens, images stay vivid even with the lights on.",
+    "related_quote": "the ViewSonic® LSC801WU delivers 8,000 lumens",
+    "description": "The body copy gives two contradictory brightness figures for the projector within three sentences: first claiming 8,000 lumens, then citing 6,500 lumens.",
+    "explanation": "Under ACC-CONTRA and ACC-SPECS, technical specifications must remain consistent across an asset. Conflicting lumen figures undermine buyer trust and risk misrepresenting product capabilities during bid evaluations.",
+    "rule_source": "ACC-CONTRA",
+    "fix": "Verify the correct lumen specification for the LSC801WU against the official product spec sheet and use that exact figure consistently throughout the body copy.",
+    "severity": "MAJOR",
+    "origin": "W3 rules/images",
+    "image": true,
+    "source": "llm",
+    "lens": "page",
+    "category": "ACC-CONTRA",
+    "problem": "The body copy gives two contradictory brightness figures for the projector within three sentences: first claiming 8,000 lumens, then citing 6,500 lumens.",
+    "block_id": "B05",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Banner copy targets K-12 classrooms instead of higher education",
+    "quote": "Brighter lessons for every K-12 classroom",
+    "related_quote": "Laser projection for higher ed",
+    "description": "The banner headline specifies K-12 classrooms, contradicting the campaign's stated Higher Ed vertical and the lecture-hall focus of the email and social copy.",
+    "explanation": "Under AUD-SCOPE and PROC-CONSIST, multi-asset campaign components must target the intended vertical consistently. Delivering K-12 messaging inside a higher education package misdirects ad placement and alienates university procurement audiences.",
+    "rule_source": "AUD-SCOPE",
+    "fix": "Revise the banner headline to target higher education, for example: 'Brighter lectures for every higher ed hall'.",
+    "severity": "MAJOR",
+    "origin": "W3 rules/images",
+    "image": true,
+    "source": "llm",
+    "lens": "page",
+    "category": "AUD-SCOPE",
+    "problem": "The banner headline specifies K-12 classrooms, contradicting the campaign's stated Higher Ed vertical and the lecture-hall focus of the email and social copy.",
+    "block_id": "B11",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Projector described as lecture capture hardware",
+    "quote": "Lecture capture, simplified.",
+    "related_quote": "Meet the ViewSonic® LSC series team at booth 214 and see hybrid teaching in action.",
+    "description": "The copy describes the LSC series laser projector as a simplified lecture capture solution, confusing display projection hardware with video recording and encoding tools.",
+    "explanation": "Under ACC-MECH, marketing copy must accurately describe device functionality. A laser projector displays visuals but does not capture, record, or manage lecture video feeds, creating incorrect functional expectations for prospective buyers.",
+    "rule_source": "ACC-MECH",
+    "fix": "Update the phrasing to describe projection capabilities, such as 'Lecture hall displays, simplified.' or 'Hybrid teaching projection, simplified.'",
+    "severity": "MAJOR",
+    "origin": "W3 rules/images",
+    "image": true,
+    "source": "llm",
+    "lens": "page",
+    "category": "ACC-MECH",
+    "problem": "The copy describes the LSC series laser projector as a simplified lecture capture solution, confusing display projection hardware with video recording and encoding tools.",
+    "block_id": "B09",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   },
+   {
+    "title": "Unverified claim that ceiling mount is included in the box",
+    "quote": "Install it in minutes with the included ceiling mount.",
+    "related_quote": "",
+    "description": "The copy asserts that a ceiling mount is included in the box and installs in minutes, which is atypical for high-brightness commercial installation projectors.",
+    "explanation": "Under ACC-SPECS and ACC-CLAIMS, in-box packaging contents must be verified against official SKU bills of materials. Promising an included mount when mounts are sold separately leads to customer dissatisfaction, fulfillment disputes, and product returns.",
+    "rule_source": "ACC-SPECS",
+    "fix": "Verify whether the ceiling mount is bundled with the LSC801WU; if sold separately, revise to 'Install easily using standard ceiling mounting options.'",
+    "severity": "MAJOR",
+    "origin": "W3 rules/images",
+    "image": true,
+    "source": "llm",
+    "lens": "page",
+    "category": "ACC-SPECS",
+    "problem": "The copy asserts that a ceiling mount is included in the box and installs in minutes, which is atypical for high-brightness commercial installation projectors.",
+    "block_id": "B05",
+    "quote_check": "exact, block corrected by code",
+    "tier": "LIKELY",
+    "section": "Pattern"
+   }
+  ],
+  "handoffs": {
+   "sentences": 15,
+   "atoms": 9,
+   "candidates": 22,
+   "final_cards": 11,
+   "dropped_by_editor": [],
+   "defects_left": {
+    "w1": [],
+    "w2": [
+     "ACC-LINEUP card 1 ('Unverified lineup wide TAA compliance cl'): description is 112 characters, minimum 120"
+    ],
+    "w3": [],
+    "editor": []
+   },
+   "failed_draft_or_citation_check": 0
+  },
+  "images": [],
+  "rules": [
+   {
+    "rule": "Google Ads headline length",
+    "applies_to_this_channel": false,
+    "what_the_rule_literally_requires": "Google Ads headlines must not exceed the hard platform limit of 30 characters.",
+    "what_the_page_actually_does": "No Google Ads assets are present in this draft package.",
+    "verdict": "not applicable"
+   },
+   {
+    "rule": "Google Ads description length",
+    "applies_to_this_channel": false,
+    "what_the_rule_literally_requires": "Google Ads descriptions must not exceed the hard platform limit of 90 characters.",
+    "what_the_page_actually_does": "No Google Ads assets are present in this draft package.",
+    "verdict": "not applicable"
+   },
+   {
+    "rule": "Email preview line required",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Every email asset must include a designated preview or preheader line.",
+    "what_the_page_actually_does": "The email draft includes a preheader line labeled B03 reading 'See the LSC series in person at booth 214'.",
+    "verdict": "pass"
+   },
+   {
+    "rule": "No emojis in text-based emails",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Text-based email copy must be completely free of emoji characters.",
+    "what_the_page_actually_does": "No emojis are present in the email subject, preheader, body, or CTA copy.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Registered trademark symbol placement",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "A registered trademark symbol (R) must appear after ViewSonic and other registered brand names on first mention.",
+    "what_the_page_actually_does": "The registered trademark symbol is placed after ViewSonic in the subject line, body, and social post copy.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "Bullet formatting style",
+    "applies_to_this_channel": false,
+    "what_the_rule_literally_requires": "Feature bullet lists must use bold bullet headings followed by a colon rather than a dash.",
+    "what_the_page_actually_does": "No bullet lists or sell-sheet feature bullets are present in the draft.",
+    "verdict": "not applicable"
+   },
+   {
+    "rule": "No hard dates in evergreen/nurture content",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Avoid specific session dates or deadlines that can become stale by the time copy is deployed.",
+    "what_the_page_actually_does": "Mentions booth 214 for an in-person event, with no explicit calendar dates.",
+    "verdict": "checked by code"
+   },
+   {
+    "rule": "On-image headline present for social/display assets",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Social posts and display assets must provide a populated on-image headline field.",
+    "what_the_page_actually_does": "Social post asset includes block B08 with on-image headline 'Laser projection for higher ed'.",
+    "verdict": "pass"
+   },
+   {
+    "rule": "Google Ads / LinkedIn Ads character limits checked per headline option",
+    "applies_to_this_channel": false,
+    "what_the_rule_literally_requires": "Every paid ad headline and description option must be individually validated against platform limits.",
+    "what_the_page_actually_does": "No paid ad copy variations or Google/LinkedIn ad options are included.",
+    "verdict": "not applicable"
+   },
+   {
+    "rule": "Subject line length appropriate for preview pane",
+    "applies_to_this_channel": true,
+    "what_the_rule_literally_requires": "Subject lines must remain concise enough to fit comfortably within email preview panes without truncating key information.",
+    "what_the_page_actually_does": "Subject line is 60 characters long ('Bring lecture halls to life with ViewSonic® laser projection').",
+    "verdict": "pass"
+   }
+  ]
+ }
+]

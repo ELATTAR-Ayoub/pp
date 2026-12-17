@@ -1,0 +1,19 @@
+{
+  "char_limits": [
+    {"rule": "Google Ads headline length", "applies_to_channel": ["ad"], "field_hint": "headline", "max_chars": 30},
+    {"rule": "Google Ads description length", "applies_to_channel": ["ad"], "field_hint": "description", "max_chars": 90}
+  ],
+  "required_elements": [
+    {"rule": "Email preview line required", "applies_to_channel": ["email"], "look_for": ["preview", "preheader"]},
+    {"rule": "On-image headline present for social/display assets", "applies_to_channel": ["social", "web ad", "banner"], "look_for": ["on-image headline", "headline"]}
+  ],
+  "forbidden_elements": [
+    {"rule": "No emojis in text-based emails", "applies_to_channel": ["email"], "check": "emoji_regex"}
+  ],
+  "symbol_requirements": [
+    {"rule": "Registered trademark symbol placement", "applies_to_channel": ["*"], "brand_terms": ["ViewSonic", "ViewBoard", "ViewShare"], "required_symbol": "\u00ae", "note": "Flag first mention of each brand term with no (R)/\u00ae nearby (within ~3 words)"}
+  ],
+  "date_risk": [
+    {"rule": "No hard dates in evergreen/nurture content", "applies_to_channel": ["email"], "check": "date_regex", "note": "Only a risk for evergreen/nurture-labeled content, not campaign-specific sends with a real send date"}
+  ]
+}

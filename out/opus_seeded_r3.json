@@ -1,0 +1,179 @@
+{
+ "findings": [
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "EdTech",
+   "problem": "The email uses \"EdTech\" twice (intro paragraph and training-session line); the confirmed casing rule is \"Edtech\" with no capital T.",
+   "fix": "Change both instances of \"EdTech\" to \"Edtech\"."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "LIKELY",
+   "quote": "just by plugging in the wireless casting kit",
+   "problem": "Email: \"just by [verb]ing\" is the flagged minimizing construction that makes the claim sound smaller than intended.",
+   "fix": "Drop \"just\", e.g. \"teachers can share lessons by connecting the Wireless Presentation System.\""
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "wireless casting kit",
+   "problem": "Email: the settled official product category name for the WPD-900 is \"Wireless Presentation System\", not a casting kit.",
+   "fix": "Replace \"wireless casting kit\" with \"Wireless Presentation System\"."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "LIKELY",
+   "quote": "Add a slot-in PC to the OPS bay",
+   "problem": "Email: installing a slot-in PC/OPS unit is a swap, not an addition; reviewers corrected \"add\" to \"swap out\".",
+   "fix": "Rephrase as \"Swap in a slot-in PC via the OPS bay\"."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "you get a full internal computer",
+   "problem": "Email: a slot-in PC/OPS unit must not be described as an internal computer (mechanism-accuracy rule).",
+   "fix": "Remove \"internal\", e.g. \"you get full PC computing power\"."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "100% universal",
+   "problem": "Email: absolute compatibility overclaim; the approved wording is \"near universal\".",
+   "fix": "Change to \"near universal with the devices your schools already own\"."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "costs less than Promethean",
+   "problem": "Email names a competitor (Promethean) directly, against the standing policy, and the price comparison has no stated source.",
+   "fix": "Replace with \"other brands\" / \"competitive solutions\", or drop the unsourced price comparison."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "smart displays",
+   "problem": "Email: \"smart displays\" is on the avoid list (confusion with competitor brand SMART and with consumer Smart TVs).",
+   "fix": "Use \"commercial displays\" or remove the phrase."
+  },
+  {
+   "category": "TERMINOLOGY",
+   "tier": "CONFIRMED",
+   "quote": "The Zero-OS display built for schools.",
+   "problem": "Google Ad description uses \"Zero-OS\", which the team explicitly decided not to use; the headline in the same ad already says OS-Free.",
+   "fix": "Replace \"Zero-OS\" with \"OS-Free\"."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "",
+   "problem": "Email has a subject line but no preview/preheader line, which every email asset requires.",
+   "fix": "Add a preview line under the subject line."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "Give every classroom a fresh start 🚀",
+   "problem": "Email subject line contains an emoji (🚀); emojis must be removed from text-based emails.",
+   "fix": "Remove the emoji (keep only if confirmed as an HTML/graphic email)."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "With the ViewSonic CDE G3 series",
+   "problem": "Email: first mention of ViewSonic has no ® symbol (ViewBoard® later in the copy is correctly marked).",
+   "fix": "Change to \"ViewSonic®\" on first mention."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "Join our live EdTech training session on March 14",
+   "problem": "Email is labeled a nurture series (email 2 of 4) yet names a hard session date that is likely to be past by the time it sends.",
+   "fix": "Remove the specific date, e.g. \"Join one of our upcoming live Edtech training sessions\"."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "CDEG3 OS-Free Commercial Display",
+   "problem": "Google Ad headline is 32 characters, exceeding Google's 30-character headline limit by 2.",
+   "fix": "Shorten, e.g. \"CDE G3 OS-Free Display\"."
+  },
+  {
+   "category": "FORMAT",
+   "tier": "CONFIRMED",
+   "quote": "The Zero-OS display built for schools. Simple to manage, simple to secure, and ready for every classroom on day one.",
+   "problem": "Google Ad description is 116 characters, exceeding the 90-character limit by 26.",
+   "fix": "Trim to 90 or fewer, e.g. \"The OS-Free display built for schools. Simple to manage and secure from day one.\""
+  },
+  {
+   "category": "STYLE-FILLER",
+   "tier": "LIKELY",
+   "quote": "Bringing modern tech into every classroom is always a priority.",
+   "problem": "Email opening line is generic filler carrying no concrete claim; this exact sentence is the taxonomy's example of a line to cut.",
+   "fix": "Cut the sentence and open on the CDE G3 benefit."
+  },
+  {
+   "category": "TONE-NEGFRAME",
+   "tier": "LIKELY",
+   "quote": "See 5 mistakes schools make when they refresh classroom displays.",
+   "problem": "Email leads with mistake/problem-first framing; house style prefers positive framing (\"See 5 mistakes\" was previously changed to \"Avoid 5 mistakes\").",
+   "fix": "Change to \"Avoid 5 mistakes when refreshing classroom displays.\""
+  },
+  {
+   "category": "BRAND-SELFDEPRECATE",
+   "tier": "LIKELY",
+   "quote": "Unlike older ViewBoard® panels that slow down after a few years",
+   "problem": "Email disparages ViewSonic's own ViewBoard line to praise the CDE G3, implying ViewSonic's other products degrade.",
+   "fix": "Remove the comparison and state the CDE G3 performance benefit on its own."
+  },
+  {
+   "category": "ACC-CLAIMS",
+   "tier": "LIKELY",
+   "quote": "It has the fastest boot time of any classroom display.",
+   "problem": "Email makes an unqualified superlative claim against all classroom displays with no test or source behind it; unverified here.",
+   "fix": "Remove, or replace with a sourced, specific boot-time figure."
+  },
+  {
+   "category": "ACC-SPECS",
+   "tier": "LIKELY",
+   "quote": "The 65-inch CDE6530-G3 gives every student a clear view, and its 75\" 4K screen",
+   "problem": "Email: the same sentence calls the CDE6530-G3 65-inch and then says its screen is 75-inch 4K, an internal size inconsistency.",
+   "fix": "Correct to the right size/SKU for each claim (e.g. name the 75\" model separately)."
+  },
+  {
+   "category": "ACC-LINEUP",
+   "tier": "LIKELY",
+   "quote": "Every display in the lineup includes built-in wireless casting",
+   "problem": "Email claims a feature for the entire lineup; unverified that every SKU includes it, and the same sentence says a separate kit is needed.",
+   "fix": "Scope to the models that have it (\"select models\") or confirm lineup-wide."
+  },
+  {
+   "category": "ACC-CONTRA",
+   "tier": "LIKELY",
+   "quote": "includes built-in wireless casting, so teachers can share lessons just by plugging in the wireless casting kit",
+   "problem": "Email calls casting \"built-in\" and then says it requires plugging in a separate kit, which contradicts itself.",
+   "fix": "Describe it either as built-in or as requiring the Wireless Presentation System, not both."
+  },
+  {
+   "category": "STRAT-PRIORITY",
+   "tier": "LIKELY",
+   "quote": "Why buy a new panel when a slot-in PC makes your old one feel new for a fraction of the cost?",
+   "problem": "Email argues districts should not buy new panels, which undercuts the sales goal of the CDE G3 campaign (historical reviewer preference was for districts to buy new panels).",
+   "fix": "Cut the line, or frame the slot-in PC as an upgrade option for the new panel."
+  },
+  {
+   "category": "PROC-CONSIST",
+   "tier": "LIKELY",
+   "quote": "CDEG3",
+   "problem": "Google Ad headline writes the product as \"CDEG3\" while the other ad description and the email use \"CDE G3\", so naming is inconsistent across assets.",
+   "fix": "Use \"CDE G3\" consistently."
+  },
+  {
+   "category": "LEGAL-DISCLAIMER",
+   "tier": "CONFIRMED",
+   "quote": "",
+   "problem": "The email has no legal disclaimer; the Email standard variant applies, and the competitor reference (Promethean) needs the trademark-ownership language if it stays.",
+   "fix": "Add the \"Email — standard\" disclaimer from the legal reference (not inserted by this check)."
+  }
+ ]
+}

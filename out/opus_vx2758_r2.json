@@ -1,0 +1,182 @@
+[
+  {
+    "asset": "Email (Work)",
+    "tier": "WEAK PRECEDENT",
+    "section": "Historical",
+    "category": "TIME-STALE",
+    "quote": "ViewBoard ships December 5",
+    "problem": "A hard date in an email was flagged before as likely to have passed by send time (row 9, dvLED V1 Feedback, Enterprise/Email; matched on vertical+channel only). A December ship date in a 'spring campaign' raises the same risk.",
+    "fix": "Prior fix used: \"Remove the specific date from nurture content\"."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "LEGAL-TM",
+    "quote": "Meet the new ViewBoard from Viewsonic",
+    "problem": "First mention of ViewBoard has no registered trademark symbol (format_check: MISSING).",
+    "fix": "Use \"ViewBoard®\" on first mention."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "TIME-STALE",
+    "quote": "ViewBoard ships December 5",
+    "problem": "format_check returned NEEDS_JUDGMENT on the date; this is labeled a spring campaign, so a December 5 ship date will be past or contradictory at send time.",
+    "fix": "Remove the date or replace with a send-accurate availability line (e.g. \"Available now\")."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "LEGAL-DISCLAIMER",
+    "quote": "",
+    "problem": "The email has no legal disclaimer (no ©, no 'subject to change' language).",
+    "fix": "Add the \"Email — standard\" disclaimer from legal-disclaimers.md (not inserted by this check)."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "LEGAL-TM",
+    "quote": "Meet the new ViewBoard from Viewsonic",
+    "problem": "Brand name is miscased (\"Viewsonic\") and carries no ®; the format script's case-sensitive match did not catch it.",
+    "fix": "Write \"ViewSonic®\" on first mention."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "The ViewBoard IFP6552 is the world's best interactive display.",
+    "problem": "Unverified absolute superlative with no test or source behind it.",
+    "fix": "Replace with a specific, supportable benefit of the IFP6552, or cite the source of the claim."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "PROC-CONSIST",
+    "quote": "Work, game and create on the move with a ColorPro monitor",
+    "problem": "Preheader promotes a ColorPro monitor while subject and body are about a ViewBoard; the preview line does not match the email.",
+    "fix": "Rewrite the preheader to support the ViewBoard IFP6552 message."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "BRAND-CONFUSE",
+    "quote": "Smarter classrooms start here",
+    "problem": "\"Smart\" wording in an interactive-display classroom email risks association with competitor brand SMART.",
+    "fix": "Use a non-\"smart\" headline (e.g. \"Better classrooms start here\")."
+  },
+  {
+    "asset": "Email (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Smarter classrooms start here",
+    "problem": "Asset is labeled \"Work\" but the headline targets classrooms (Education); audience scope is unclear.",
+    "fix": "Confirm the intended vertical and align the headline (business vs. education) to it."
+  },
+  {
+    "asset": "Social Post (Play)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-MISSING",
+    "quote": "",
+    "problem": "No on-image headline field in the social post (format_check: MISSING).",
+    "fix": "Add and fill the on-image headline before submission (if the post is image-based)."
+  },
+  {
+    "asset": "Social Post (Play)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "LEGAL-TM",
+    "quote": "The VX2758 from Viewsonic",
+    "problem": "format_check flagged the ViewSonic mention (in the hashtag) as missing ®; the first in-copy mention is \"Viewsonic\", miscased and also without ®.",
+    "fix": "Write \"ViewSonic®\" in the post copy; leave the hashtag as #ViewSonic."
+  },
+  {
+    "asset": "Social Post (Play)",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "LEGAL-DISCLAIMER",
+    "quote": "",
+    "problem": "Post makes a competitor comparison but carries no comparative-claim disclaimer.",
+    "fix": "Apply comparative-claim disclaimer language (closest variant: \"Blog — with competitor/comparative claims reference\"), or remove the comparison."
+  },
+  {
+    "asset": "Social Post (Play)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "Faster than Samsung.",
+    "problem": "Names a competitor directly (policy: say \"other brands\") and makes an unverified comparative speed claim.",
+    "fix": "Drop the competitor name; if a comparison is kept, use \"other brands\" with a verified source."
+  },
+  {
+    "asset": "Social Post (Play)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "The VX2758 from Viewsonic has a 1 ms response time!!",
+    "problem": "Response-time spec is unverified here and imprecise (no measurement basis such as MPRT/GtG).",
+    "fix": "Verify against the VX2758 spec sheet and state the measurement basis (e.g. \"1 ms (MPRT)\")."
+  },
+  {
+    "asset": "Google Ads (Play)",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "BRAND-CONFUSE",
+    "quote": "ColorPro smart displays for creators.",
+    "problem": "\"smart displays\" is a confirmed avoid term (SMART brand confusion / consumer Smart TV miscategorization; seen 2x).",
+    "fix": "Replace with a non-\"smart\" term, e.g. \"ColorPro monitors for creators\"."
+  },
+  {
+    "asset": "Google Ads (Play)",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-CHARLIMIT",
+    "quote": "The fastest ColorPro creator monitor you can buy today",
+    "problem": "Headline 1 is 54 characters, 24 over Google's 30-character limit.",
+    "fix": "Shorten to 30 characters or fewer (e.g. \"ColorPro VP2786 for Creators\")."
+  },
+  {
+    "asset": "Google Ads (Play)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "The fastest ColorPro creator monitor you can buy today",
+    "problem": "Unverified absolute \"fastest ... you can buy\" market claim.",
+    "fix": "Remove the superlative or back it with a verified source."
+  },
+  {
+    "asset": "Google Ads (Play)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TONE-VERTICAL",
+    "quote": "Play, Google Ads",
+    "problem": "Ad is labeled \"Play\" (gaming) but the copy is ColorPro creator content for the VP2786.",
+    "fix": "Confirm the product line for this ad and align label and copy."
+  },
+  {
+    "asset": "Banner (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "LEGAL-TM",
+    "quote": "Sign in to myviewboard today",
+    "problem": "Brand name written in lowercase (\"myviewboard\") with no trademark mark.",
+    "fix": "Write \"myViewBoard\" with its required mark (confirm ® vs ™)."
+  },
+  {
+    "asset": "Banner (Work)",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "PROC-CONSIST",
+    "quote": "Book a free demo",
+    "problem": "Headline asks users to sign in to myViewBoard while the CTA offers a demo; the two point to different actions.",
+    "fix": "Align the headline and CTA to one action."
+  }
+]

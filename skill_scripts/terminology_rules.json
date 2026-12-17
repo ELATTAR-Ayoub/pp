@@ -1,0 +1,126 @@
+[
+  {
+    "term": "EdTech",
+    "match_type": "exact_word",
+    "correct_form": "Edtech",
+    "rule": "Casing — should be 'Edtech', not 'EdTech'",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "smart displays",
+    "match_type": "phrase",
+    "aliases": ["smart display", "Smart TV", "Smart TVs"],
+    "correct_form": "commercial displays",
+    "rule": "Avoid — risk of brand confusion with competitor 'SMART', and miscategorizing ViewSonic displays as consumer Smart TVs",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "corridors",
+    "match_type": "exact_word",
+    "correct_form": "hallways (business) or lecture halls (higher ed)",
+    "rule": "Vertical-dependent replacement — check audience before applying",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "auditoriums",
+    "match_type": "exact_word",
+    "correct_form": "training rooms (business) or lecture halls (higher ed)",
+    "rule": "Vertical-dependent replacement — check audience before applying",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "wireless screen casting kit",
+    "match_type": "phrase",
+    "aliases": ["Casting Solution", "wireless casting kit"],
+    "correct_form": "Wireless Presentation System",
+    "rule": "Official product category name for WPD-900",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "Zero-OS",
+    "match_type": "exact_word",
+    "correct_form": "OS-Free",
+    "rule": "Prior team decision — do not reintroduce 'Zero-OS'",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "just",
+    "match_type": "hedging_word",
+    "correct_form": "(remove, or rephrase without the minimizer)",
+    "rule": "Flagged for making claims sound smaller/weaker than intended, specifically in two constructions: 'just by [verb]ing' and 'just as [x] as'. Matched by pattern, not by every occurrence of the word.",
+    "times_seen": 3,
+    "status": "Confirmed"
+  },
+  {
+    "term": "internal computer",
+    "match_type": "phrase",
+    "aliases": ["internal PC"],
+    "correct_form": "(do not describe a slot-in PC/OPS unit as 'internal')",
+    "rule": "Mechanism accuracy — a slot-in PC is not an internal computer",
+    "times_seen": 2,
+    "status": "Confirmed"
+  },
+  {
+    "term": "add",
+    "match_type": "context_dependent",
+    "context_hint": "only when describing installing a slot-in PC/OPS unit",
+    "correct_form": "swap / swap out",
+    "rule": "Mechanism accuracy — installing an OPS unit is a swap, not an addition",
+    "times_seen": 1,
+    "status": "Confirmed"
+  },
+  {
+    "term": "100% universal",
+    "match_type": "phrase",
+    "correct_form": "near universal",
+    "rule": "Overclaim correction",
+    "times_seen": 1,
+    "status": "Confirmed"
+  },
+  {
+    "term": "climb the ladder",
+    "match_type": "phrase",
+    "correct_form": "(avoid entirely)",
+    "rule": "Corporate-sounding cliche",
+    "times_seen": 1,
+    "status": "Confirmed"
+  },
+  {
+    "term": "Newline",
+    "match_type": "exact_word",
+    "correct_form": "other brands / competitive solutions",
+    "rule": "Named competitor — avoid naming directly unless explicitly approved for that asset",
+    "times_seen": 3,
+    "status": "Confirmed"
+  },
+  {
+    "term": "Promethean",
+    "match_type": "exact_word",
+    "correct_form": "other brands / competitive solutions",
+    "rule": "Named competitor — avoid naming directly unless explicitly approved for that asset",
+    "times_seen": 3,
+    "status": "Confirmed"
+  },
+  {
+    "term": "SMART",
+    "match_type": "exact_word_case_sensitive",
+    "correct_form": "other brands / competitive solutions",
+    "rule": "Named competitor (case-sensitive — lowercase 'smart' is a separate BRAND-CONFUSE issue, not this rule)",
+    "times_seen": 3,
+    "status": "Confirmed"
+  },
+  {
+    "term": "BenQ",
+    "match_type": "exact_word",
+    "correct_form": "other brands / competitive solutions",
+    "rule": "Named competitor — avoid naming directly unless explicitly approved for that asset",
+    "times_seen": 3,
+    "status": "Confirmed"
+  }
+]

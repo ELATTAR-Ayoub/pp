@@ -1,0 +1,92 @@
+[
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "LEGAL-DISCLAIMER",
+    "quote": "© ViewSonic Corporation. All rights reserved. Corporate names and trademarks stated herein are the property of their respective companies. Specifications subject to change without notice.",
+    "problem": "Footer is a partial disclaimer: it lacks the 'Actual performance... may vary' sentence, the unsubscribe line and the year required by the Email standard variant.",
+    "fix": "Replace the footer with the 'Email - standard' disclaimer from the legal reference (do not paraphrase it)."
+  },
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "With 6,500 lumens, images stay vivid even with the lights on.",
+    "problem": "Brightness contradicts the earlier line in the same body ('delivers 8,000 lumens' for the LSC801WU); a reader cannot tell which figure applies to which model.",
+    "fix": "Use one verified lumen figure, or name the SKU each figure belongs to."
+  },
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-LINEUP",
+    "quote": "Every model in the LSC series is TAA compliant.",
+    "problem": "Compliance claimed for the whole series; unverified here and only safe if every LSC SKU is TAA compliant.",
+    "fix": "Confirm TAA status per SKU; otherwise scope it, e.g. 'The LSC801WU is TAA compliant' or 'Select LSC models are TAA compliant.'"
+  },
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CONTRA",
+    "quote": "Once reserved for cinemas, your faculty can now enjoy laser projection in any room.",
+    "problem": "'In any room' contradicts 'Designed for large lecture halls' (an 8,000-lumen large-venue unit), and 'Once reserved for cinemas' is an unsourced historical claim.",
+    "fix": "Keep the large-venue positioning, e.g. 'Bring laser projection to your largest lecture halls and auditoriums,' and drop the cinema claim unless it can be sourced."
+  },
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-MECH",
+    "quote": "Install it in minutes with the included ceiling mount.",
+    "problem": "Unverified claims that a ceiling mount ships in the box and that a large-venue ceiling install takes minutes.",
+    "fix": "Verify box contents; if no mount is included, remove the line or reword to a verifiable installation benefit."
+  },
+  {
+    "asset": "Higher Ed, Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TIME-STALE",
+    "quote": "See the LSC series in person at booth 214",
+    "problem": "Booth number without the event name or dates: meaningless to the reader and stale once the conference ends.",
+    "fix": "Name the event and dates (e.g. 'Visit us at booth 214 at <conference>, <dates>') and confirm the send is timed before the event."
+  },
+  {
+    "asset": "Higher Ed, Social Post",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-MECH",
+    "quote": "Lecture capture, simplified.",
+    "problem": "A projector does not capture lectures or enable hybrid teaching on its own ('see hybrid teaching in action'); the post describes a capability the product does not have.",
+    "fix": "Lead with what the LSC does, e.g. 'Bright, sharp laser projection for every seat in the lecture hall.'"
+  },
+  {
+    "asset": "Higher Ed, Social Post",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TIME-STALE",
+    "quote": "Meet the ViewSonic® LSC series team at booth 214",
+    "problem": "Booth number with no event name or date; stale after the conference.",
+    "fix": "Add the event name and dates, and schedule the post only for the run-up to the event."
+  },
+  {
+    "asset": "Higher Ed, Banner",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Brighter lessons for every K-12 classroom",
+    "problem": "Banner in a Higher Ed campaign targets K-12 classrooms, and does not match the lecture-hall message in the email and social post.",
+    "fix": "Retarget to higher ed and align with the other assets, e.g. 'Laser brightness for every lecture hall.'"
+  },
+  {
+    "asset": "Higher Ed, Banner",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "",
+    "problem": "Banner names no brand, product or product type (no ViewSonic, LSC, laser or projector), so the ad does not say what is being sold.",
+    "fix": "Add the product, e.g. 'ViewSonic® LSC laser projectors: brighter lecture halls.'"
+  }
+]

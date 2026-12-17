@@ -1,0 +1,19 @@
+
+===== gen_b | gemini-2.5-pro | r1 | sentences 15 atoms 9 -> candidates 22 -> final 11 | editor dropped 0 | defects left 1 | failed checks 0
+  [LIKE|MAJOR|ACC-CONTRA] Conflicting lumen specifications for LSC801WU projector || "With 6,500 lumens, images stay vivid even wit"
+  [LIKE|MINOR|STYLE-AI] Dangling modifier illogically attaches cinema history to faculty || "Once reserved for cinemas, your faculty can n"
+  [LIKE|MAJOR|ACC-SCOPE] Universal room claim contradicts large lecture hall positioning || "Once reserved for cinemas, your faculty can n"
+  [LIKE|MAJOR|ACC-CLAIMS] Unverified rapid installation claim and bundled ceiling mount || "Install it in minutes with the included ceili"
+  [LIKE|MAJOR|ACC-MECH] Incorrect mechanism attributing lecture capture to laser projector || "Lecture capture, simplified."
+  [LIKE|MAJOR|AUD-SCOPE] Audience vertical mismatch targeting K-12 in higher ed campaign || "Brighter lessons for every K-12 classroom"
+  [LIKE|MINOR|ACC-SPECS] Unexpanded procurement acronym TAA in commercial copy || "Every model in the LSC series is TAA complian"
+  [LIKE|MAJOR|FMT-MISSING] Missing mandatory unsubscribe mechanism in email footer || "© ViewSonic Corporation. All rights reserved."
+  [LIKE|MAJOR|TIME-STALE] Event booth reference lacks event name and dates || "See the LSC series in person at booth 214"
+  [LIKE|MINOR|PROC-CONSIST] CTA action conflicts with preheader event invitation || "Request a quote"
+  [LIKE|MAJOR|ACC-LINEUP] Unverified lineup-wide TAA compliance claim || "Every model in the LSC series is TAA complian"
+  [LIKE|MAJOR|ACC-CONTRA] Lumen rating contradicts earlier spec in same paragraph || "With 6,500 lumens, images stay vivid even wit"
+  [LIKE|MAJOR|AUD-SCOPE] Banner copy targets K-12 classrooms instead of higher education || "Brighter lessons for every K-12 classroom"
+  [LIKE|MAJOR|ACC-MECH] Projector described as lecture capture hardware || "Lecture capture, simplified."
+  [LIKE|MAJOR|ACC-SPECS] Unverified claim that ceiling mount is included in the box || "Install it in minutes with the included ceili"
+  IMAGES: 
+  RULE BREACHES: []

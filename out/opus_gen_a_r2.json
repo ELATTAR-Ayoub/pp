@@ -1,0 +1,272 @@
+[
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "OTHER (Zero-OS naming)",
+    "quote": "Zero-OS",
+    "problem": "Team previously decided not to use 'Zero-OS' (Audit row 3, CDEG3 Campaign Emails & Web Ads v1: \"we had decided not to use 'Zero-OS'\"); terminology rule also says do not reintroduce it.",
+    "fix": "Replace 'Zero-OS' with 'OS-Free' (the fix used in row 3)."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "BRAND-SELFDEPRECATE",
+    "quote": "Unlike our older CDE30 series, which was slow to boot and hard to secure",
+    "problem": "Disparages ViewSonic's own CDE line as slow and insecure; same issue as Audit row 7 (CDE_G3_WPD900 V1: \"This implies our CDE/IFP/LED lines, which do have an OS, are a security risk\").",
+    "fix": "Remove the comparison; state the G3 benefit without implying other lines are less secure (row 7 fix)."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "BRAND-CONFUSE",
+    "quote": "Smart Displays",
+    "problem": "'Smart displays' is an avoided term: brand confusion with competitor SMART and with consumer Smart TVs.",
+    "fix": "Use 'commercial displays'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "AUD-SCOPE",
+    "quote": "auditoriums and corridors",
+    "problem": "'auditoriums' and 'corridors' are vertical-dependent terms; this is Enterprise copy.",
+    "fix": "Use 'training rooms' and 'hallways' (business wording)."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Terminology",
+    "category": "ACC-MECH",
+    "quote": "Just add an internal computer",
+    "problem": "Installing an OPS unit is a swap, not an addition ('add' rule, needs_judgment hit judged real).",
+    "fix": "Say 'swap in' / 'swap out' instead of 'add'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "ACC-MECH",
+    "quote": "internal computer",
+    "problem": "A slot-in PC/OPS unit must not be described as an internal computer.",
+    "fix": "Describe it as a slot-in PC / OPS module, not 'internal'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "ACC-MECH",
+    "quote": "100% universal",
+    "problem": "Overclaim: compatibility is not 100% universal.",
+    "fix": "Change to 'near universal'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "ACC-CLAIMS",
+    "quote": "BenQ and Newline",
+    "problem": "Named competitors; policy is to avoid naming them unless explicitly approved for this asset.",
+    "fix": "Use 'other brands' / 'competitive solutions', or get explicit approval and use the blog comparative-claims disclaimer."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CONTRA",
+    "quote": "The 92-inch 4K panel",
+    "problem": "Screen size contradicts itself: '92-inch' in one sentence, '98-inch screen' in the next.",
+    "fix": "Confirm the real size for CDE9230-G3 and use one figure throughout."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "so it stays perfectly readable in direct sunlight",
+    "problem": "500 nits is an indoor brightness level; 'perfectly readable in direct sunlight' is an unverified overclaim.",
+    "fix": "Drop the sunlight claim or replace with a verified viewing-condition statement (e.g. bright indoor spaces)."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "your IT team will never need to touch it again",
+    "problem": "Absolute maintenance claim that cannot be guaranteed (and a dangling modifier: 'Built for round-the-clock use, your IT team...').",
+    "fix": "Soften to a verifiable benefit, e.g. 'designed for 24/7 operation with minimal IT upkeep'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "it cuts energy bills by 40%",
+    "problem": "Unsourced price comparison ('costs less than...') and unsourced 40% energy saving.",
+    "fix": "Cite the test/source for both claims or remove them."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Download the K-12 buyer's guide",
+    "problem": "Enterprise blog ends with a K-12 (education) CTA.",
+    "fix": "Point the CTA to an Enterprise/business resource."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TONE-NEGFRAME",
+    "quote": "Why Smart Displays Are Dead",
+    "problem": "Problem-first headline that declares a whole display category dead, including ViewSonic's own OS-based lines.",
+    "fix": "Lead with the G3's positive benefit, e.g. 'Meet the OS-Free CDE9230-G3'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "LEGAL-TM",
+    "quote": "from Viewsonic",
+    "problem": "Brand name miscased ('Viewsonic') and missing ® on first mention (the format script's case-sensitive ® check does not catch this spelling).",
+    "fix": "Write 'ViewSonic®'."
+  },
+  {
+    "asset": "Blog: Why Smart Displays Are Dead",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "Legal disclaimer (missing)",
+    "quote": "",
+    "problem": "No legal disclaimer; blog makes competitor/comparative claims.",
+    "fix": "Add the 'Blog — with competitor/comparative claims reference' disclaimer variant."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "CONFIRMED",
+    "section": "Historical",
+    "category": "OTHER (Zero-OS naming)",
+    "quote": "Zero-OS",
+    "problem": "Team previously decided not to use 'Zero-OS' (Audit row 3); terminology rule also says do not reintroduce it.",
+    "fix": "Replace 'Zero-OS' with 'OS-Free' (row 3 fix)."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "The world's most secure commercial display",
+    "problem": "Unverified superlative security claim with no test or source.",
+    "fix": "Remove the superlative or cite the source; state the concrete security benefit (no OS to patch)."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "Zero maintenance. Zero risk.",
+    "problem": "Absolute claims that cannot be guaranteed; choppy fragment rhythm.",
+    "fix": "Replace with a qualified, natural sentence about reduced maintenance and patching."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "TIME-STALE",
+    "quote": "Join our live webinar on October 3",
+    "problem": "Hard date with no year; an October webinar may be past by the time the ad runs.",
+    "fix": "Confirm the run window; use the full date or remove it."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "OTHER (CTA mismatch)",
+    "quote": "Shop now",
+    "problem": "CTA does not match the ad's message (webinar invite for an enterprise display).",
+    "fix": "Use a matching CTA such as 'Register' or 'Learn more'."
+  },
+  {
+    "asset": "LinkedIn Ad: World's most secure commercial display",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "",
+    "problem": "The ad never names the product (CDE9230-G3).",
+    "fix": "Name the full SKU in the headline or description."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "WEAK PRECEDENT",
+    "section": "Historical",
+    "category": "TIME-STALE",
+    "quote": "Book a demo before March 15",
+    "problem": "Hard deadline in email; Audit row 9 (Enterprise email, no SKU match) flagged a date that had passed by send time. Format script marked this NEEDS_JUDGMENT; send type not stated, and the deadline sits oddly with an 'autumn launch'.",
+    "fix": "If this is evergreen/nurture, remove the date (row 9 fix: 'Remove the specific date from nurture content'); otherwise confirm the offer window."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "STYLE-FILLER",
+    "quote": "climb the ladder",
+    "problem": "Corporate-sounding cliche on the avoid list.",
+    "fix": "Cut it; state the concrete benefit (meetings that start on time)."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "CONFIRMED",
+    "section": "Terminology",
+    "category": "Terminology (product category name)",
+    "quote": "wireless casting kit",
+    "problem": "Not the official product category name.",
+    "fix": "Use 'Wireless Presentation System'."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "FMT-MISSING",
+    "quote": "",
+    "problem": "No preview line / preheader.",
+    "fix": "Add a preview line."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "LEGAL-TM",
+    "quote": "ViewSonic CDE displays",
+    "problem": "First mention of ViewSonic has no ®.",
+    "fix": "Write 'ViewSonic®'."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Your classroom deserves better",
+    "problem": "Education subject line on an Enterprise email.",
+    "fix": "Rewrite the subject line for business meeting spaces."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-LINEUP",
+    "quote": "Every display in the CDE lineup includes a built-in wireless casting kit",
+    "problem": "Claims a feature for the whole CDE lineup; unverified that every SKU includes it.",
+    "fix": "Limit the claim to the CDE9230-G3 (or the SKUs that actually include it)."
+  },
+  {
+    "asset": "Email: Meet the CDE9230-G3",
+    "tier": "LIKELY",
+    "section": "Format",
+    "category": "Legal disclaimer (missing)",
+    "quote": "",
+    "problem": "No legal disclaimer or unsubscribe text.",
+    "fix": "Add the 'Email — standard' disclaimer variant."
+  }
+]

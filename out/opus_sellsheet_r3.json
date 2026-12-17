@@ -1,0 +1,95 @@
+{
+  "findings": [
+    {
+      "category": "LEGAL-DISCLAIMER",
+      "tier": "CONFIRMED",
+      "quote": "",
+      "problem": "The sell sheet carries no legal disclaimer at all (no performance/compatibility 'may vary' line, no 'subject to change' line, no copyright notice).",
+      "fix": "Add the 'Sell Sheet' disclaimer variant from legal-disclaimers.md (the third-party control-system sentence can be dropped since no partner is named)."
+    },
+    {
+      "category": "FORMAT",
+      "tier": "LIKELY",
+      "quote": "CLEAR VISUALS IN LARGE ROOMS",
+      "problem": "Feature blocks use all-caps headings on their own line; house style for sell-sheet feature lists is a bold heading followed by a colon.",
+      "fix": "Format each feature as a bold heading followed by a colon, then the body text (e.g. 'Clear Visuals in Large Rooms: The now-accessible...')."
+    },
+    {
+      "category": "BRAND-SELFDEPRECATE",
+      "tier": "LIKELY",
+      "quote": "without the cost or complexity of traditional video walls",
+      "problem": "Frames 'traditional video walls' as costly and complex, which disparages ViewSonic's own cabinet-based dvLED and LCD video wall lines.",
+      "fix": "Position on the all-in-one benefit without knocking video walls, e.g. 'with a simpler, all-in-one alternative to multi-panel builds'."
+    },
+    {
+      "category": "BRAND-SELFDEPRECATE",
+      "tier": "LIKELY",
+      "quote": "eliminating the need for external control boxes and complex multi-cabinet setups",
+      "problem": "Calling multi-cabinet setups 'complex' undercuts ViewSonic's own multi-cabinet dvLED products that still use external controllers.",
+      "fix": "Say what the unit includes (e.g. 'no separate control box required') rather than calling other setups complex."
+    },
+    {
+      "category": "ACC-CONTRA",
+      "tier": "LIKELY",
+      "quote": "A simplified OS keeps daily use easy and secure",
+      "problem": "Claiming an on-board OS makes the display 'secure' sits against ViewSonic's OS-Free positioning elsewhere (OS-Free as the security benefit), and 'secure' is unsubstantiated.",
+      "fix": "Drop 'and secure' or replace with a specific, verified security feature."
+    },
+    {
+      "category": "ACC-CONTRA",
+      "tier": "LIKELY",
+      "quote": "making branding content and presentations clearly visible from anywhere",
+      "problem": "'Visible from anywhere' overclaims and conflicts with the sheet's own stated 170° viewing angle.",
+      "fix": "Change to 'clearly visible across the room' or 'from wide viewing angles'."
+    },
+    {
+      "category": "ACC-CLAIMS",
+      "tier": "LIKELY",
+      "quote": "With 600 nits of brightness and 170° wide viewing angles, content stays crisp even in brightly lit rooms",
+      "problem": "'Crisp even in brightly lit rooms' is an unverified performance claim; 600 nits is moderate for high-ambient-light spaces like lobbies.",
+      "fix": "Verify with product team or soften to 'in typical indoor lighting'."
+    },
+    {
+      "category": "ACC-CLAIMS",
+      "tier": "LIKELY",
+      "quote": "daily management is streamlined, reducing IT tickets and TCO",
+      "problem": "Reductions in IT tickets and TCO are stated as fact with no test, source or comparison basis behind them.",
+      "fix": "Soften to 'helping reduce maintenance effort' or cite the supporting data."
+    },
+    {
+      "category": "ACC-LINEUP",
+      "tier": "LIKELY",
+      "quote": "Available in 108\" to 163\" sizes with FHD and 2K resolutions",
+      "problem": "Specs (600 nits, 99% screen-to-body, 170°, mobile-trolley mounting) are presented as true for the whole 108\"-163\" series; trolley mounting in particular may not apply to the largest sizes.",
+      "fix": "Confirm each spec applies to every SKU, or qualify with 'select models' / 'up to'."
+    },
+    {
+      "category": "ACC-SPECS",
+      "tier": "LIKELY",
+      "quote": "the ViewSonic LDE COB series of All-in-one dvLEDs delivers crisp visuals",
+      "problem": "Product naming is inconsistent: 'All-in-One' in the title, 'All-in-one' here, and 'Series' vs 'series'; no specific SKUs or pixel pitch are listed.",
+      "fix": "Standardize to 'LDE COB Series of All-in-One dvLED Displays' and list the full model numbers with key specs."
+    },
+    {
+      "category": "AUD-SCOPE",
+      "tier": "LIKELY",
+      "quote": "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE",
+      "problem": "The copy targets enterprise, but the hero image shows a student group in a school-style atrium, reading as an education asset.",
+      "fix": "Swap the hero image for a corporate lobby or boardroom scene."
+    },
+    {
+      "category": "STYLE-AI",
+      "tier": "LIKELY",
+      "quote": "An ultra-slim profile also allows fixed wall mounting or mobile trolleys for permanent and multipurpose rooms",
+      "problem": "The copy has repetitive, templated phrasing: 'Bring...' opens two sections, 'seamless', 'crisp' and 'streamlined' each appear twice, and 'also' is used here with nothing to refer back to.",
+      "fix": "Vary the openers and adjectives and remove the orphaned 'also'."
+    },
+    {
+      "category": "STYLE-FILLER",
+      "tier": "LIKELY",
+      "quote": "while full-front access keeps long-term maintenance effortless",
+      "problem": "'Effortless' maintenance is a vague, unprovable filler claim, like 'adds everyday convenience' elsewhere.",
+      "fix": "State the concrete benefit, e.g. 'full-front access means modules can be serviced without removing the display'."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "asset": "Email",
+    "tier": "CONFIRMED",
+    "section": "Format",
+    "category": "LEGAL-DISCLAIMER",
+    "quote": "© ViewSonic Corporation. All rights reserved. Corporate names and trademarks stated herein are the property of their respective companies. Specifications subject to change without notice.",
+    "problem": "Footer is a partial disclaimer: compared with the 'Email — standard' variant it lacks the actual-performance line, the unsubscribe line and the © year.",
+    "fix": "Replace the footer with the full 'Email — standard' legal disclaimer (including the unsubscribe line and © 2026)."
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "With 6,500 lumens, images stay vivid even with the lights on.",
+    "problem": "Brightness contradicts the previous sentence, which gives the LSC801WU 8,000 lumens.",
+    "fix": "Use one verified lumen figure, or name the other model the 6,500 figure belongs to."
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-LINEUP",
+    "quote": "Every model in the LSC series is TAA compliant.",
+    "problem": "Compliance claimed for the whole series; may only hold for select SKUs and is unverified here.",
+    "fix": "Confirm TAA status per SKU; otherwise say 'select LSC models are TAA compliant' or name the compliant SKU."
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CONTRA",
+    "quote": "Once reserved for cinemas, your faculty can now enjoy laser projection in any room.",
+    "problem": "'In any room' contradicts 'Designed for large lecture halls'; the sentence also has a dangling modifier (faculty were 'once reserved for cinemas').",
+    "fix": "Drop 'in any room' and fix the modifier, e.g. 'Laser projection, once reserved for cinemas, now fits your largest lecture halls.'"
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-CLAIMS",
+    "quote": "Install it in minutes with the included ceiling mount.",
+    "problem": "Unverified claims that a ceiling mount is included and that installation takes minutes.",
+    "fix": "Verify the mount is in the box and the install time with product; otherwise remove or soften the line."
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-SPECS",
+    "quote": "up to 30,000 hours of maintenance-free operation",
+    "problem": "Specific technical claim (lifetime and maintenance-free) that this check cannot verify.",
+    "fix": "Verify against the LSC801WU spec sheet before submission."
+  },
+  {
+    "asset": "Email",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "OTHER",
+    "quote": "See the LSC series in person at booth 214",
+    "problem": "Conference push references a booth number but never names the event or its dates (same in the social post).",
+    "fix": "Name the conference and dates alongside the booth number in the email and social post."
+  },
+  {
+    "asset": "Social Post",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "ACC-MECH",
+    "quote": "Lecture capture, simplified.",
+    "problem": "Attributes lecture capture and hybrid teaching ('see hybrid teaching in action') to a projector, which does not record or stream lectures.",
+    "fix": "Describe what the projector actually does (large, bright image in lecture halls) instead of capture or hybrid features."
+  },
+  {
+    "asset": "Banner",
+    "tier": "LIKELY",
+    "section": "Pattern",
+    "category": "AUD-SCOPE",
+    "quote": "Brighter lessons for every K-12 classroom",
+    "problem": "Banner targets K-12 classrooms inside a Higher Ed campaign built around lecture halls.",
+    "fix": "Retarget to higher ed, e.g. 'Brighter lectures for every lecture hall'."
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "findings": [
+    {
+      "category": "LEGAL-DISCLAIMER",
+      "tier": "CONFIRMED",
+      "quote": "",
+      "problem": "The sell sheet has no legal disclaimer at all (no 'subject to change' language, no © line, no trademark attribution). It references third-party Pro AV control integration and HDMI CEC, so the Sell Sheet variant with the integration-partner trademark reference applies.",
+      "fix": "Add the 'Sell Sheet — with integration-partner trademark reference' disclaimer from legal-disclaimers.md (list the actual control systems supported, plus HDMI attribution if required)."
+    },
+    {
+      "category": "BRAND-SELFDEPRECATE",
+      "tier": "LIKELY",
+      "quote": "without the cost or complexity of traditional video walls",
+      "problem": "Calling traditional video walls costly and complex disparages ViewSonic's own cabinet-based dvLED and LCD video wall lines, which are still sold.",
+      "fix": "Reframe positively, e.g. 'with a simpler, more budget-friendly path to a big-screen dvLED experience'."
+    },
+    {
+      "category": "BRAND-SELFDEPRECATE",
+      "tier": "LIKELY",
+      "quote": "eliminating the need for external control boxes and complex multi-cabinet setups",
+      "problem": "Labeling multi-cabinet setups and external controllers as 'complex' runs down ViewSonic's own multi-cabinet dvLED solutions.",
+      "fix": "State the benefit without the comparison, e.g. 'so everything you need is in one pre-configured unit'."
+    },
+    {
+      "category": "ACC-CLAIMS",
+      "tier": "LIKELY",
+      "quote": "making branding content and presentations clearly visible from anywhere",
+      "problem": "'Visible from anywhere' is an absolute overclaim; the sheet itself specifies a 170° viewing angle, so visibility is not unlimited.",
+      "fix": "Soften to 'clearly visible from across the room' or 'from virtually any seat'."
+    },
+    {
+      "category": "ACC-CLAIMS",
+      "tier": "LIKELY",
+      "quote": "daily management is streamlined, reducing IT tickets and TCO",
+      "problem": "Reduced IT tickets and lower TCO are stated as fact with no test, source or comparison basis behind them; 'TCO' is also an undefined acronym.",
+      "fix": "Qualify ('can help reduce IT workload and total cost of ownership (TCO)') or cite the supporting data."
+    },
+    {
+      "category": "ACC-CLAIMS",
+      "tier": "LIKELY",
+      "quote": "With 600 nits of brightness and 170° wide viewing angles, content stays crisp even in brightly lit rooms",
+      "problem": "600 nits is modest for dvLED, and the 'even in brightly lit rooms' performance claim is unverified against the product spec.",
+      "fix": "Confirm the brightness spec with product management and tone down to 'well-lit meeting spaces' unless verified."
+    },
+    {
+      "category": "ACC-SPECS",
+      "tier": "LIKELY",
+      "quote": "Available in 108\" to 163\" sizes with FHD and 2K resolutions",
+      "problem": "No model numbers/SKUs or pixel pitch are given, and 'FHD and 2K' is imprecise since the two terms are often used for the same 1920x1080 class; it is unclear which sizes carry which resolution.",
+      "fix": "List the specific LDE SKUs with size, resolution (in pixels) and pixel pitch for each."
+    },
+    {
+      "category": "ACC-SPECS",
+      "tier": "LIKELY",
+      "quote": "LDE COB Series of All-in-One Direct View LED Displays",
+      "problem": "The product name is written inconsistently: 'LDE COB Series of All-in-One Direct View LED Displays' in the title vs 'LDE COB series of All-in-one dvLEDs' in the body.",
+      "fix": "Pick one official series name and casing (e.g. 'LDE COB Series' / 'All-in-One') and use it throughout."
+    },
+    {
+      "category": "STYLE-FILLER",
+      "tier": "LIKELY",
+      "quote": "while full-front access keeps long-term maintenance effortless",
+      "problem": "'Effortless' maintenance is a vague absolute that carries no concrete information and overstates the benefit.",
+      "fix": "Replace with the concrete benefit, e.g. 'while full-front access lets technicians service modules without removing the display'."
+    },
+    {
+      "category": "STYLE-AI",
+      "tier": "LIKELY",
+      "quote": "An ultra-slim profile also allows fixed wall mounting or mobile trolleys",
+      "problem": "'Also' has nothing to attach to in this standalone feature block, a sign of stitched-together, machine-patterned phrasing (the same 'also' construction appears in 'design also enables').",
+      "fix": "Drop 'also': 'An ultra-slim profile supports fixed wall mounting or mobile trolleys...'."
+    },
+    {
+      "category": "AUD-SCOPE",
+      "tier": "LIKELY",
+      "quote": "ACCESSIBLE dvLED SOLUTION FOR YOUR ENTERPRISE",
+      "problem": "The copy targets enterprise (boardrooms, lobbies, command centers), but the hero image shows students in a campus-style atrium, which reads as education.",
+      "fix": "Swap the hero image for a corporate lobby or boardroom scene that matches the enterprise positioning."
+    }
+  ]
+}
